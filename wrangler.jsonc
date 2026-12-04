@@ -1,0 +1,8 @@
+{
+  // Static site only: Cloudflare serves the files in this folder, no Worker code.
+  "name": "inspiring-premi-comparison",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public"
+  }
+}
