@@ -1,0 +1,1215 @@
+[
+ {
+  "id": "prusehat-masa-tunggu",
+  "title": "PRUSehat: kapan bisa klaim & 18 penyakit tertentu",
+  "category": "Klaim",
+  "tags": [
+   "PRUSehat",
+   "masa tunggu",
+   "18 penyakit",
+   "pengecualian",
+   "rawat jalan"
+  ],
+  "summary": "Versi RIPLAY Agustus 2026: kecelakaan langsung, penyakit umum 30 hari, 18 penyakit tertentu 12 bulan, kanker 90 hari.",
+  "content": "# Prinsip\nPRUSehat tidak memakai daftar penyakit yang ditanggung. Setelah masa tunggu, rawat inap atau bedah untuk penyakit apa pun ditanggung sesuai batas manfaat plan, kecuali yang ada di daftar pengecualian.\n# Kapan mulai bisa klaim\nKondisi | Mulai bisa klaim\nKecelakaan | Langsung (rawat inap atau tindakan rawat jalan karena kecelakaan)\nPenyakit umum | Setelah 30 hari sejak tanggal mulai atau pemulihan polis\n18 penyakit tertentu | Setelah 12 bulan sejak tanggal mulai, pemulihan, atau endorsement (mana yang paling akhir)\nKanker | Tidak ditanggung jika gejalanya sudah diketahui, atau didiagnosis/diobati, dalam 90 hari pertama\n# 18 penyakit tertentu\n- Semua jenis hernia\n- Tumor jinak, benjolan, kista (termasuk hiperplasia atau hipertrofi)\n- TBC\n- Wasir\n- Penyakit amandel atau adenoid kronis, atau yang perlu operasi\n- Kelainan rongga, sekat, atau konka hidung, termasuk sinus\n- Penyakit kelenjar tiroid\n- Histerektomi (pengangkatan rahim)\n- Tekanan darah tinggi\n- Penyakit jantung dan pembuluh darah\n- Fistula anus\n- Batu empedu\n- Batu ginjal, saluran kemih, atau kandung kemih\n- Katarak\n- Tukak lambung atau usus dua belas jari\n- Semua jenis kelainan sistem reproduksi\n- Saraf terjepit (bantalan tulang belakang menonjol)\n- Diabetes\n# Rawat jalan yang ditanggung (Plan A / Plan B)\nManfaat | Plan A | Plan B\nCuci darah | Rp15 juta per tahun polis | Rp25 juta per tahun polis\nKanker | Rp80 juta per tahun polis | Rp100 juta per tahun polis\nDBD dan/atau tifus (dengan kriteria lab) | Rp8 juta per tahun polis | Rp12 juta per tahun polis\nBedah rawat jalan | Rp15 juta | Rp25 juta\nDarurat kecelakaan (dalam 48 jam) | Rp5 juta per tahun polis | Rp7,5 juta per tahun polis\n# Contoh yang tidak pernah ditanggung\n- Kondisi yang sudah ada sebelumnya\n- Kehamilan, persalinan, kesuburan, kontrasepsi\n- Kelainan bawaan dan penyakit keturunan\n- Kesehatan jiwa\n- Gigi, kacamata, kosmetik (kecuali karena kecelakaan atau penyakit)\n- Medical check-up, vaksin, suplemen\n- HIV/AIDS dan komplikasinya\n# Catatan\nAturan OJK baru memangkas masa tunggu penyakit tertentu menjadi 6 bulan untuk polis dengan deductible, tetapi RIPLAY PRUSehat Agustus 2026 masih menulis 12 bulan. Pakai 12 bulan sampai ada konfirmasi leader.",
+  "attachment": {
+   "type": "image",
+   "url": "lib/img/prusehat-kapan-bisa-klaim.webp"
+  },
+  "sources": [
+   {
+    "name": "RIPLAY PRUSehat (Agustus 2026)",
+    "url": "https://www.prudential.co.id/content/dam/prudential-aem-lbu/plai/pdf/ps-riplay-padk37-prusehat-260821.pdf"
+   },
+   {
+    "name": "Ringkasan produk PRUSehat",
+    "url": "https://www.prudential.co.id/content/dam/prudential-aem-lbu/plai/pdf/ringkasan-product-padk/ringkasan-produk-padk-prusehat.pdf"
+   }
+  ],
+  "updated": "2026-11-18",
+  "origin": "Riset 18 Nov 2026",
+  "word": "PRUSehat"
+ },
+ {
+  "id": "ojk-masa-tunggu-6-bulan",
+  "title": "Aturan OJK: masa tunggu penyakit tertentu jadi 6 bulan",
+  "category": "Klaim",
+  "tags": [
+   "OJK",
+   "masa tunggu",
+   "deductible",
+   "regulasi"
+  ],
+  "summary": "Berlaku untuk polis dengan fitur deductible. Belum tercermin di RIPLAY PRUSehat Agustus 2026, perlu konfirmasi leader.",
+  "content": "# Isi aturan\n- Masa tunggu penyakit tertentu dipangkas dari 12 bulan menjadi maksimal 6 bulan.\n- Hanya untuk polis yang punya fitur deductible (tanggungan sendiri). Polis tanpa fitur itu tetap memakai ketentuan awal.\n# Dampak ke produk\n- PRUSehat punya tanggungan sendiri, tetapi RIPLAY Agustus 2026 masih menulis 12 bulan.\n- PRUWell Saver juga punya tanggungan sendiri; cek ketentuan polisnya.\n# Yang harus dilakukan\n- Ke nasabah, tetap pakai angka di RIPLAY/polis yang berlaku sampai ada konfirmasi resmi.\n- Infografik \"18 penyakit, 6 bulan\" di library tidak menyebut produk dan versi; jangan dipakai untuk PRUSehat.",
+  "attachment": null,
+  "sources": [
+   {
+    "name": "Fortune IDN: aturan baru OJK masa tunggu",
+    "url": "https://www.fortuneidn.com/finance/aturan-baru-ojk-berlaku-masa-tunggu-penyakit-pada-polis-asuransi-dipangkas-00-ccw2k-tpjvwq/amp"
+   }
+  ],
+  "updated": "2026-11-18",
+  "origin": "Riset 18 Nov 2026",
+  "word": "OJK"
+ },
+ {
+  "id": "prufuture",
+  "title": "PRUFuture: ringkasan produk",
+  "category": "Produk Jiwa",
+  "tags": [
+   "PRUFuture",
+   "konvensional",
+   "warisan",
+   "Plan Waiver",
+   "Plan Basic",
+   "UP"
+  ],
+  "summary": "Asuransi jiwa tradisional konvensional seumur hidup sampai usia 100, bayar 5/10/15 tahun. Tidak ada dana cair semasa hidup.",
+  "content": "# Inti produk\n- Produk konvensional dari Prudential Indonesia, jadi istilahnya premi.\n- Perlindungan sampai Tertanggung berusia 100 tahun (RIPLAY Agustus 2026; brosur lama masih menulis 120).\n- Meninggal dunia: 100% Uang Pertanggungan, lalu polis berakhir.\n- Tidak ada manfaat jatuh tempo, dana cair, atau pengembalian premi semasa hidup.\n# Usia masuk dan masa bayar (Rupiah, usia ulang tahun berikutnya)\nUsia masuk | 5 tahun | 10 tahun | 15 tahun\n1 sampai 60 | Bisa | Bisa | Bisa\n61 sampai 65 | Bisa | Bisa | Tidak tersedia\n66 sampai 70 | Bisa | Tidak tersedia | Tidak tersedia\n# Plan Waiver vs Plan Basic\n- Plan Waiver: bebas premi jika terdiagnosis 1 dari 60 kondisi kritis selama masa bayar (masa tunggu 90 hari, kondisi yang sudah ada sebelumnya dikecualikan). Premi sedikit lebih mahal.\n- Plan Basic: hanya manfaat meninggal dunia.\n# Hal yang perlu dijelaskan\n- Jika meninggal sebelum usia 5 tahun, manfaatnya dikurangi: 20% (usia 1), 40% (2), 60% (3), 80% (4).\n- Nilai tebus 0 di tahun polis 1 sampai 3.\n- RIPLAY tidak secara tegas menjamin premi tetap; jangan tulis \"premi tetap\" untuk PRUFuture.\n# Contoh di RIPLAY (tidak mengikat)\nUsia 30, bukan perokok, bayar 10 tahun, UP Rp500 juta: Plan Basic Rp421.000/bulan, Plan Waiver Rp439.000/bulan.",
+  "attachment": null,
+  "sources": [
+   {
+    "name": "RIPLAY PRUFuture (Agustus 2026)",
+    "url": "https://www.prudential.co.id/content/dam/prudential-aem-lbu/plai/pdf/ps-riplay-umum-padk37-prufuture-260821.pdf"
+   },
+   {
+    "name": "Ringkasan PRUFuture",
+    "url": "https://www.prudential.co.id/export/sites/prudential-id/id/.galleries/pdf/product/PS-PRUFuture.pdf"
+   }
+  ],
+  "updated": "2026-11-18",
+  "origin": "Riset 18 Nov 2026",
+  "word": "PRUFuture"
+ },
+ {
+  "id": "prucinta",
+  "title": "PRUCinta: ringkasan produk",
+  "category": "Produk Jiwa",
+  "tags": [
+   "PRUCinta",
+   "syariah",
+   "kontribusi",
+   "dana kembali",
+   "nilai tunai"
+  ],
+  "summary": "Syariah, bayar 10 tahun (tidak ada pilihan 5 tahun), perlindungan 20 tahun, dana kembali hingga 100% kontribusi di akhir tahun ke-20.",
+  "content": "# Inti produk\n- Produk syariah dari Prudential Syariah, jadi istilahnya kontribusi.\n- Masa bayar hanya 10 tahun; masa kepesertaan 20 tahun.\n- Usia masuk Peserta: 1 hari (usia sebenarnya) sampai 60 tahun (ulang tahun berikutnya).\n# Dana kembali\n- Jika masih hidup sampai akhir tahun polis ke-20, dibayarkan Nilai Tunai sesuai tabel polis.\n- Ringkasan produk: dapat mencapai 100% kontribusi yang dibayarkan. Angka pasti ada di ilustrasi.\n- Jika Dana Nilai Tunai lebih rendah dari tabel, Pengelola memberi hibah untuk menutup selisihnya.\n# Santunan\n- Meninggal: 100% Santunan Asuransi + Nilai Tunai.\n- Meninggal karena kecelakaan sebelum usia 70: total 300%.\n- Meninggal karena kecelakaan dalam periode Ramadan: total 400%.\n- Batas maksimum manfaat kecelakaan: Rp4 miliar (di bawah 17 tahun) dan Rp7 miliar (17 tahun ke atas).\n# Catatan\n- Bisa diperpanjang tanpa cek kesehatan sampai usia 70.\n- Untuk usia masuk 59 (ulang tahun berikutnya 60) masih bisa, tapi pastikan polis terbit sebelum ulang tahun berikutnya.",
+  "attachment": null,
+  "sources": [
+   {
+    "name": "Brosur PRUCinta",
+    "url": "https://www.prudentialsyariah.co.id/export/sites/syariahcorp-id/id/.galleries/pdf/product/FA-Brochure-PRUCinta-250507.pdf"
+   },
+   {
+    "name": "RIPLAY PRUCinta",
+    "url": "https://www.prudentialsyariah.co.id/export/sites/syariahcorp-id/id/.galleries/pdf/product/FA-RIPLAY-PRUCinta-221025.pdf"
+   }
+  ],
+  "updated": "2026-11-18",
+  "origin": "Riset 18 Nov 2026",
+  "word": "PRUCinta"
+ },
+ {
+  "id": "pruanugerah",
+  "title": "PRUAnugerah Syariah: ringkasan produk",
+  "category": "Produk Jiwa",
+  "tags": [
+   "PRUAnugerah",
+   "syariah",
+   "Dana Usia Mapan",
+   "warisan",
+   "wakaf"
+  ],
+  "summary": "Syariah, perlindungan sampai usia 120, Dana Usia Mapan cair sekaligus (100% atau 80% kontribusi tergantung usia masuk).",
+  "content": "# Inti produk\n- Produk syariah, jadi istilahnya kontribusi.\n- Perlindungan sampai usia 120.\n- Ada fasilitas wakaf.\n# Dana Usia Mapan\nUsia masuk | Besar dana | Kapan cair\n1 sampai 55 | 100% kontribusi yang dibayar | Ulang tahun polis terdekat setelah usia 60, atau ulang tahun polis ke-25, mana yang lebih akhir\n56 sampai 60 | 80% kontribusi yang dibayar | Ulang tahun polis terdekat setelah usia 80\nDi atas 60 | Cek ilustrasi | Cek ilustrasi\n# Santunan\n- Meninggal: 150% Santunan Asuransi sebelum Dana Usia Mapan cair, 100% sesudahnya (+ Nilai Tunai).\n- Meninggal karena kecelakaan sebelum usia 70: total hingga 250%.\n- Kecelakaan saat periode musim liburan atau ibadah: total hingga 350%.\n- Tambahan santunan kecelakaan dibatasi Rp2 miliar per tertanggung.\n# Bebas kontribusi\nKontribusi dibebaskan jika terdiagnosis 1 dari 60 kondisi kritis selama masa bayar.",
+  "attachment": null,
+  "sources": [
+   {
+    "name": "Brosur PRUAnugerah Syariah",
+    "url": "https://www.prudentialsyariah.co.id/export/sites/syariahcorp-id/id/.galleries/pdf/FA-Brosur-PRUAnugerah-Syariah-240613.pdf"
+   },
+   {
+    "name": "RIPLAY PRUAnugerah Syariah",
+    "url": "https://www.prudentialsyariah.co.id/content/dam/prudential-aem-lbu/psla/pdf/FA-RIPLAY-PRUAnugerah-Syariah-221025.pdf"
+   }
+  ],
+  "updated": "2026-11-18",
+  "origin": "Riset 18 Nov 2026",
+  "word": "PRUAnugerah"
+ },
+ {
+  "id": "pruheritage",
+  "title": "PRUHeritage Syariah Essential Plan: ringkasan produk",
+  "category": "Produk Jiwa",
+  "tags": [
+   "PRUHeritage",
+   "syariah",
+   "warisan",
+   "Booster Proteksi"
+  ],
+  "summary": "Syariah, fokus warisan, perlindungan sampai usia 100, santunan bisa naik sampai 150% lewat Booster Proteksi. Tidak ada Dana Usia Mapan.",
+  "content": "# Inti produk\n- Produk syariah untuk perencanaan warisan.\n- Perlindungan sampai Peserta berusia 100 tahun.\n- Kontribusi tetap selama masa bayar, mulai Rp500.000/bulan.\n- Tidak ada Dana Usia Mapan; Booster menambah santunan, bukan dana yang dicairkan.\n# Usia masuk dan masa bayar (usia ulang tahun berikutnya)\nMasa bayar | Usia masuk\n5 tahun | 1 sampai 70\n10 tahun | 1 sampai 65\n15 tahun | 1 sampai 60\nSampai usia 60 | 1 sampai 45\nSampai usia 99 | 1 sampai 60\n# Santunan\n- Meninggal: 100% Santunan Asuransi + Booster Proteksi (jika ada).\n- Booster Proteksi: +10% Santunan Asuransi setiap 5 tahun mulai awal tahun polis ke-11, maksimal +50% (total 150%).\n# Catatan\n- Ada aturan santunan minimum khusus untuk usia masuk 51 sampai 60; cek ilustrasi.\n- Jika ditebus setelah ulang tahun polis ke-3, ada pengembalian sebagian Dana Tabarru' sesuai rumus polis.",
+  "attachment": null,
+  "sources": [
+   {
+    "name": "RIPLAY PRUHeritage Syariah Essential Plan IDR",
+    "url": "https://www.prudentialsyariah.co.id/content/dam/prudential-aem-lbu/psla/files/PADK37%20(PRUHeritage%20Syariah%20Essential%20Plan%20IDR)%20-%2027042026.pdf"
+   },
+   {
+    "name": "Brosur PRUHeritage Syariah",
+    "url": "https://www.prudentialsyariah.co.id/content/dam/prudential-aem-lbu/psla/files/FA-Brochure-PRUHeritage-Syariah-IDR-USD_25012026.pdf"
+   }
+  ],
+  "updated": "2026-11-18",
+  "origin": "Riset 18 Nov 2026",
+  "word": "PRUHeritage"
+ },
+ {
+  "id": "pca",
+  "title": "PRUCritical Amanah (PCA): Plan Plus & Plan Basic",
+  "category": "Produk Sakit Kritis",
+  "tags": [
+   "PCA",
+   "PRUCritical Amanah",
+   "syariah",
+   "kondisi kritis",
+   "tahap awal",
+   "angioplasti"
+  ],
+  "summary": "Syariah, perlindungan sakit kritis sejak tahap awal. Plus sampai usia 85 dengan santunan kembali di akhir; Basic sampai usia 120.",
+  "content": "# Syarat\n- Usia masuk Peserta: 6 sampai 60 tahun (ulang tahun berikutnya).\n- Masa bayar: 5, 10, atau 15 tahun. Bayar tahunan, 6 bulanan, 3 bulanan, atau bulanan.\n- Santunan minimal Rp100 juta. Kontribusi minimal Rp500.000/bulan (Plan Plus).\n- Full underwriting.\n# Manfaat\nManfaat | Besar | Efek ke polis\nKondisi kritis tahap awal | 25% Santunan Asuransi, maks. Rp1 miliar | Mengurangi santunan, polis lanjut\nBebas kontribusi | Sisa kontribusi dibebaskan setelah klaim tahap awal disetujui | Polis lanjut\nAngioplasti / tindakan invasif jantung | 10% Santunan Asuransi, maks. Rp200 juta | Tidak mengurangi santunan\nKondisi kritis tahap akhir | 100% (atau sisa setelah tahap awal) | Polis berakhir\nMeninggal dunia | 100% (atau sisa setelah tahap awal) | Polis berakhir\nAkhir kepesertaan (Plan Plus saja) | 100% (atau sisa) jika masih hidup di usia 85 | Polis berakhir\n# Perbedaan plan\n- Plan Plus: perlindungan sampai usia 85, ada manfaat akhir kepesertaan.\n- Plan Basic: perlindungan sampai usia 120, tanpa manfaat akhir kepesertaan.\n# Catatan\n- Masa tunggu 90 hari kalender untuk manfaat kondisi kritis; tidak berlaku untuk meninggal dunia.\n- Tiap manfaat hanya dibayar 1 kali selama masa kepesertaan. Jika beberapa kondisi didiagnosis di tanggal yang sama, hanya dibayar 1 kali.\n- Daftar kondisi: 61 kategori, masing-masing dengan stadium awal/menengah dan stadium lanjut (lihat RIPLAY).",
+  "attachment": null,
+  "sources": [
+   {
+    "name": "RIPLAY PCA Plan Plus (Mei 2026)",
+    "url": "https://www.prudentialsyariah.co.id/content/dam/prudential-aem-lbu/psla/files/PADK37(PCA%20Plus%20-%20RIPLAY%20Umum)%20-%2005052026.pdf"
+   },
+   {
+    "name": "RIPLAY PCA Plan Basic (April 2026)",
+    "url": "https://www.prudentialsyariah.co.id/content/dam/prudential-aem-lbu/psla/pdf/FA%20-%20RIPLAY%20PCA%20Basic_MK251_05042026.pdf"
+   }
+  ],
+  "updated": "2026-11-18",
+  "origin": "Riset 18 Nov 2026",
+  "word": "PCA"
+ },
+ {
+  "id": "rs-bali-pruwell",
+  "title": "RS rekanan Bali untuk PRUWell Medical Bronze A",
+  "category": "Rumah Sakit",
+  "tags": [
+   "Bali",
+   "rumah sakit",
+   "cashless",
+   "reimbursement",
+   "PRUWell",
+   "PMN"
+  ],
+  "summary": "Daftar RS cashless dan reimbursement di Bali per 12 November 2026 (PRUMedical Network). Daftar bisa berubah.",
+  "content": "# Cashless\nRS mengajukan penjaminan ke Prudential. Biaya yang tidak dijamin tetap dibayar sendiri.\nArea | Rumah sakit\nDenpasar | Bali International Hospital; Bali Royal Hospital (BROS); BaliMed; Prima Medika; Kasih Ibu Denpasar; Surya Husadha; Surya Husadha Ubung; Puri Raharja; Bhakti Rahayu Denpasar; RSUD Bali Mandara; RSUP Prof. Ngoerah\nBadung | Siloam Hospitals Bali; BIMC Kuta; BIMC Nusa Dua; Murni Teguh Tuban; Kasih Ibu Kedonganan; Surya Husadha Nusa Dua; Garba Med Kerobokan\nGianyar | Ari Canti; Kasih Ibu Saba\nTabanan | Kasih Ibu Tabanan; Bhakti Rahayu Tabanan\nBuleleng | BaliMed Buleleng; Kertha Usada\nWilayah lainnya | BaliMed Karangasem; BaliMed Negara & Bunda Jembrana (Jembrana); Bangli Medika Canti; Permata Hati Klungkung\n# Reimbursement\nBayar dahulu, lalu ajukan penggantian biaya sesuai manfaat dan ketentuan polis.\nArea | Rumah sakit\nDenpasar | RSUD Wangaya; Bhayangkara Denpasar; RS Tk. II Udayana; RS Khusus Mata Bali Mandara\nBadung | RS Mangusada; RS Universitas Udayana; RSUD Giri Asih; RSUD Suwiti\nGianyar | RSUD Sanjiwani Gianyar; RS Umum Payangan\nTabanan | RSUD Tabanan; RSUD Singasana\nBuleleng | RSUD Kabupaten Buleleng; RSUD Giri Emas; RSUD Tangguwisia; RS Tk. IV Singaraja\nWilayah lainnya | RSUD Bangli; RSUD Negara (Jembrana); RSUD Karangasem; RS Pratama Kubu (Karangasem); Grha Bhakti Medika (Klungkung)\n# Sebelum berobat\n- Cek status RS, hak kamar, dan penjaminan sebelum rawat inap. Daftar dapat berubah.\n- Reimbursement: simpan kuitansi asli, rincian biaya, resume medis, dan hasil pemeriksaan; lengkapi formulir klaim.\n- RS di luar daftar dapat diajukan lewat reimbursement sesuai ketentuan polis; penggantian tidak otomatis disetujui.\n- RSUD Bali Mandara dan RS Khusus Mata Bali Mandara adalah dua RS berbeda.",
+  "attachment": null,
+  "sources": [
+   {
+    "name": "Cek daftar terbaru PRUMedical Network",
+    "url": "https://bit.ly/PMN-RSRekanan"
+   }
+  ],
+  "updated": "2026-11-12",
+  "origin": "Materi Rere (PRUMedical Network 12 Nov 2026)",
+  "word": "RS Bali"
+ },
+ {
+  "id": "material-servicing",
+  "title": "Formulir pengalihan servicing agent",
+  "category": "Administrasi",
+  "tags": [
+   "servicing",
+   "pengalihan agen",
+   "formulir",
+   "pemegang polis"
+  ],
+  "summary": "Formulir pengalihan servicing agent atas permintaan pemegang polis.",
+  "content": "# Isi formulir\n- Nomor polis dan nama pemegang polis wajib diisi.\n- Tanda tangan pemegang polis, servicing agent lama, dan servicing agent baru mengikuti ketentuan pada formulir.\n- Tanda tangan agen lama wajib jika polis masih di-servicing agen awal atau dialihkan kurang dari 24 bulan sejak pengalihan terakhir.\n- Pengajuan diproses jika formulir lengkap dan benar; persetujuan tetap menjadi hak Prudential Indonesia.\n# Versi sumber\nLampiran I Agency Update No. 030/PLA/II/2021. Tanggal ini merupakan versi dokumen, bukan konfirmasi bahwa formulir masih berlaku saat ini.",
+  "attachment": null,
+  "research": false,
+  "sources": [],
+  "updated": "2026-11-16",
+  "origin": "PRU Library lama",
+  "word": "Formulir"
+ },
+ {
+  "id": "pruwell",
+  "title": "PRUWell Medical: brosur produk",
+  "category": "Produk Kesehatan",
+  "tags": [
+   "PRUWell",
+   "brosur",
+   "Bronze",
+   "Silver",
+   "Gold",
+   "Platinum",
+   "Diamond"
+  ],
+  "summary": "Brosur PRUWell Medical versi 08/25, lengkap dengan manfaat, plan, dan ketentuan.",
+  "content": "# Dokumen produk\nBrosur yang kamu unggah: 778/DR/BRCH/08/25. Buka PDF asli untuk tabel lengkap dan ketentuan.\n# Masa tunggu dan pengecualian\nBrosur memuat masa tunggu umum 30 hari dengan ketentuan pengecualian untuk kecelakaan. Ketentuan 18 penyakit tertentu merujuk periode 12 bulan sesuai brosur.\n# Catatan sumber\nInfografik Masa Tunggu yang diunggah terpisah menyebut 6 bulan dan tidak menyebut produk/versi. Jangan menerapkan angka tersebut otomatis pada PRUWell Medical. Polis dan versi ketentuan terkait harus diperiksa.",
+  "attachment": {
+   "type": "link",
+   "name": "Ringkasan PRUWell Medical (situs Prudential)",
+   "url": "https://www.prudential.co.id/content/dam/prudential-aem-lbu/plai/pdf/ps-pruwell-medical-v3.pdf"
+  },
+  "research": false,
+  "sources": [],
+  "updated": "2026-11-16",
+  "origin": "PRU Library lama",
+  "word": "PRUWell"
+ },
+ {
+  "id": "prusehat",
+  "title": "PRUSehat: brosur produk",
+  "category": "Produk Kesehatan",
+  "tags": [
+   "PRUSehat",
+   "brosur",
+   "Sehat A",
+   "Sehat B"
+  ],
+  "summary": "Brosur PRUSehat versi 11/25: plan, manfaat, tanggungan sendiri, dan pengecualian.",
+  "content": "# Dokumen produk\nBrosur yang kamu unggah: 1018/DR/BRCH/11/25. PDF asli tersedia di bawah.\n# Pengecualian yang perlu diperhatikan\nBrosur menyebut 18 penyakit tertentu yang terjadi dalam 12 bulan pertama sejak tanggal mulai pertanggungan atau pemulihan terakhir sesuai ketentuan polis.\n# Perbedaan antarsumber\nInfografik Masa Tunggu terpisah menyebut 6 bulan tanpa identitas produk/versi. Simpan sebagai referensi terpisah, bukan ketentuan PRUSehat yang terkonfirmasi.",
+  "attachment": {
+   "type": "link",
+   "name": "Brosur PRUSehat (situs Prudential)",
+   "url": "https://www.prudential.co.id/content/dam/prudential-aem-lbu/plai/pdf/Brochure-PRUSehat.pdf"
+  },
+  "research": false,
+  "sources": [],
+  "updated": "2026-11-16",
+  "origin": "PRU Library lama",
+  "word": "PRUSehat"
+ },
+ {
+  "id": "material-bpjs",
+  "title": "PRUSehat bersama BPJS: alur KAPJ",
+  "category": "Klaim",
+  "tags": [
+   "PRUSehat",
+   "BPJS",
+   "KAPJ",
+   "rawat inap"
+  ],
+  "summary": "Panduan pada infografik: cek polis, rujukan BPJS, admisi, dan konfirmasi biaya.",
+  "content": "# Alur pada materi\n- Pastikan BPJS dan polis PRUSehat aktif; konfirmasi penggunaan KAPJ di rumah sakit.\n- Ikuti alur rujukan BPJS atau ketentuan darurat JKN.\n- Sampaikan penggunaan KAPJ saat mendaftar rawat inap, dengan identitas dan dokumen terkait.\n- Cek biaya yang dijamin dan biaya pribadi sebelum menyetujui naik kelas.\n# Ilustrasi pada gambar\nTagihan Rp50 juta, asumsi tarif paket JKN Rp40 juta, BPJS Rp30 juta, selisih diajukan ke PRUSehat Rp20 juta. Ini ilustrasi pada materi, bukan jaminan pembayaran.\nPembayaran mengikuti manfaat, limit, tanggungan sendiri jika berlaku, serta hasil verifikasi klaim. Materi mencantumkan Kepmenkes HK.01.07/Menkes/1117/2025 sebagai acuan; acuan tersebut belum diverifikasi terpisah.",
+  "attachment": {
+   "type": "image",
+   "url": "lib/img/prusehat-bpjs-kapj.webp"
+  },
+  "research": false,
+  "sources": [],
+  "updated": "2026-11-16",
+  "origin": "PRU Library lama",
+  "word": "PRUSehat"
+ },
+ {
+  "id": "material-pruwell-table",
+  "title": "PRUWell Medical: tabel manfaat semua plan",
+  "category": "Produk Kesehatan",
+  "tags": [
+   "PRUWell",
+   "tabel manfaat",
+   "Bronze",
+   "Silver",
+   "Gold",
+   "Platinum",
+   "Diamond"
+  ],
+  "summary": "Tabel perbandingan Bronze A/B, Silver A/B, Gold, Platinum, dan Diamond.",
+  "content": "# Perbandingan pada infografik\nPlan | Limit tahunan | Batas harga kamar per hari\nBronze A | Rp4 miliar | Rp600 ribu\nBronze B | Rp5 miliar | Rp1,2 juta\nSilver A | Rp4 miliar | Rp600 ribu\nSilver B | Rp6 miliar | Rp1,2 juta\nGold | Rp8 miliar | Rp1,8 juta\nPlatinum | Rp17,5 miliar | Rp2 juta\nDiamond | Rp22,5 miliar | Rp2,5 juta\n# Ketentuan\nBiaya kamar mengikuti kriteria plan atau batas harga kamar, mana yang lebih besar, sesuai materi. Angka tabel ini adalah ringkasan dari gambar; buka gambar dan brosur untuk wilayah, rincian manfaat, Booster, serta ketentuan lainnya.",
+  "attachment": {
+   "type": "image",
+   "url": "lib/img/pruwell-tabel-plan.webp"
+  },
+  "research": false,
+  "sources": [],
+  "updated": "2026-11-16",
+  "origin": "PRU Library lama",
+  "word": "PRUWell"
+ },
+ {
+  "id": "material-prusehat-table",
+  "title": "PRUSehat: tabel manfaat Sehat A & B",
+  "category": "Produk Kesehatan",
+  "tags": [
+   "PRUSehat",
+   "tabel manfaat",
+   "Sehat A",
+   "Sehat B"
+  ],
+  "summary": "Tabel manfaat rawat inap, rawat jalan, batas tahunan, dan PRUHemat.",
+  "content": "# Ringkasan angka pada gambar\nManfaat | Sehat A | Sehat B\nLimit tahunan | Rp900 juta | Rp1 miliar\nKamar per hari | Rp600 ribu | Rp900 ribu\nICU per hari | Rp1,2 juta | Rp1,8 juta\nTindakan bedah | Rp60 juta | Rp80 juta\nAneka perawatan RS per rawat inap | Rp12 juta | Rp18 juta\nKanker per tahun | Rp80 juta | Rp100 juta\nCuci darah per tahun | Rp15 juta | Rp25 juta\nDBD/tifus per tahun | Rp8 juta | Rp12 juta\n# Wilayah\nAsia kecuali Singapura, Jepang, dan Hong Kong, sebagaimana tertulis pada materi. Setiap manfaat memiliki batas dan ketentuan sendiri. Buka sumber untuk satuan, kriteria laboratorium, dan rincian PRUHemat.",
+  "attachment": {
+   "type": "image",
+   "url": "lib/img/prusehat-tabel-manfaat.webp"
+  },
+  "research": false,
+  "sources": [],
+  "updated": "2026-11-16",
+  "origin": "PRU Library lama",
+  "word": "PRUSehat"
+ },
+ {
+  "id": "material-profile",
+  "title": "Prudential: infografik company profile",
+  "category": "Perusahaan",
+  "tags": [
+   "company profile",
+   "Prudential",
+   "2025",
+   "sejarah"
+  ],
+  "summary": "Materi profil perusahaan dengan sejarah dan angka tahun 2025 sebagaimana tercantum pada gambar.",
+  "content": "# Isi materi\nGambar memuat tahun berdiri 1848, hadir di Indonesia sejak 1995, serta angka aset, laba, market share, dan pembayaran klaim untuk 2025.\n# Status sumber\nAngka dan klaim pemasaran disimpan sebagaimana materi yang diunggah, belum diverifikasi terhadap laporan perusahaan. Gambar menggunakan kurs ilustrasi Rp16.700/USD. Buka file asli untuk konteks dan catatan kaki.",
+  "attachment": null,
+  "research": false,
+  "sources": [],
+  "updated": "2026-11-16",
+  "origin": "PRU Library lama",
+  "word": "Profil"
+ },
+ {
+  "id": "material-waiting",
+  "title": "Masa tunggu: infografik 18 penyakit khusus",
+  "category": "Underwriting",
+  "tags": [
+   "masa tunggu",
+   "18 penyakit",
+   "perlu konfirmasi"
+  ],
+  "summary": "Infografik menyebut 1 hari, 30 hari, dan 6 bulan; produk serta versi tidak dicantumkan.",
+  "content": "# Perlu konfirmasi sebelum digunakan\nGambar menyebut kecelakaan 1 hari, penyakit umum 30 hari, dan 18 penyakit khusus 6 bulan. Identitas produk dan versi ketentuan tidak terlihat. Brosur PRUWell Medical 08/25 dan PRUSehat 11/25 yang diunggah memiliki ketentuan 12 bulan untuk 18 penyakit tertentu. Jangan menyamakan materi ini dengan kedua produk tersebut.\n# Daftar pada gambar\n- Semua jenis hernia\n- Tuberkulosis (TBC)\n- Fistula anus\n- Penyakit kelenjar tiroid\n- Diabetes\n- Bantalan tulang belakang yang menonjol\n- Gangguan amandel atau adenoid kronis atau perlu operasi\n- Batu ginjal, saluran kemih, atau kandung kemih\n- Kelainan sistem reproduksi, termasuk endometriosis dan miom\n- Tumor jinak, benjolan, kista, atau pembesaran jaringan\n- Wasir\n- Katarak\n- Batu saluran empedu\n- Tekanan darah tinggi\n- Tukak lambung atau usus dua belas jari\n- Histerektomi dengan atau tanpa pengangkatan tuba dan ovarium\n- Penyakit jantung dan pembuluh darah\n- Kelainan rongga, sekat, atau konka hidung, termasuk sinus",
+  "attachment": {
+   "type": "image",
+   "url": "lib/img/masa-tunggu-18-penyakit.webp"
+  },
+  "research": false,
+  "sources": [],
+  "updated": "2026-11-16",
+  "origin": "PRU Library lama",
+  "word": "Masa Tunggu"
+ },
+ {
+  "id": "material-hospital",
+  "title": "PRUhospital & surgical cover: tabel Rupiah",
+  "category": "Produk Lama",
+  "tags": [
+   "hospital surgical",
+   "plan A–H",
+   "tabel manfaat",
+   "produk lama"
+  ],
+  "summary": "Tabel manfaat rawat inap, pembedahan, dan rawat jalan plan A–H; nominal dalam ribuan rupiah.",
+  "content": "# Tabel sumber\nMateri menampilkan plan A sampai H, biaya kamar, ICU, dokter, pembedahan, aneka perawatan RS, ambulans, serta manfaat rawat jalan.\n# Satuan dan versi\nKolom maksimal Rp (000): nominal dalam ribuan rupiah. Tanggal efektif dan versi tidak dicantumkan pada gambar. Periksa polis yang bersangkutan sebelum menggunakan tabel. File asli tersedia untuk pembacaan angka lengkap.",
+  "attachment": {
+   "type": "image",
+   "url": "lib/img/hospital-surgical-tabel-rupiah.webp"
+  },
+  "research": false,
+  "sources": [],
+  "updated": "2026-11-16",
+  "origin": "PRU Library lama",
+  "word": "H&S Cover"
+ },
+ {
+  "id": "height",
+  "title": "Tinggi & berat badan: anak dan dewasa",
+  "category": "Underwriting",
+  "tags": [
+   "tinggi badan",
+   "berat badan",
+   "minimum",
+   "maksimum",
+   "anak",
+   "dewasa"
+  ],
+  "summary": "Tabel anak laki-laki/perempuan menurut umur dan rentang berat dewasa menurut tinggi pada materi.",
+  "content": "# Dewasa: transkripsi tabel sumber\nTinggi tertulis di gambar | Berat minimum (kg) | Berat maksimum (kg)\n1.975 | 72 | 105\n1.950 | 70 | 103\n1.925 | 68 | 100\n1.900 | 66 | 97\n1.875 | 65 | 94\n1.850 | 63 | 91\n1.825 | 61 | 90\n1.800 | 60 | 87\n1.775 | 58 | 85\n1.750 | 57 | 83\n1.725 | 55 | 80\n1.700 | 54 | 79\n1.675 | 53 | 77\n1.650 | 51 | 75\n1.625 | 50 | 74\n1.600 | 49 | 73\n1.575 | 47 | 71\n1.550 | 46 | 69\n1.525 | 45 | 68\n1.500 | 44 | 66\n1.475 | 43 | 65\n1.450 | 42 | 63\n1.425 | 41 | 61\n# Catatan satuan\nHeader gambar dewasa tertulis Tinggi (cm), tetapi angka menggunakan format seperti 1.750. Format dipertahankan persis dan belum dinormalisasi menjadi cm karena tidak konsisten. Konfirmasi sumber sebelum digunakan sebagai acuan underwriting.\n# Bayi dan anak\nGambar asli juga memuat tinggi dan berat pria/wanita dari usia 2 bulan sampai 18 tahun. Angka anak adalah nilai tunggal pada materi, bukan rentang minimum–maksimum. Sebagian angka tampak tidak konsisten; gunakan gambar asli dan konfirmasi panduan yang berlaku. Versi/tanggal dokumen tidak tercantum.",
+  "attachment": {
+   "type": "image",
+   "url": "lib/img/tinggi-berat-badan.webp"
+  },
+  "research": false,
+  "sources": [],
+  "updated": "2026-11-16",
+  "origin": "PRU Library lama",
+  "word": "Tinggi & Berat"
+ },
+ {
+  "id": "material-hospital-plus",
+  "title": "PRU Hospital & Surgical Plus: kartu lama",
+  "category": "Produk Lama",
+  "tags": [
+   "hospital surgical plus",
+   "kartu lama",
+   "plan A–H",
+   "tabel manfaat"
+  ],
+  "summary": "Tabel kartu lama dengan manfaat terbatas sesuai tabel, plan A–H, dalam ribuan rupiah.",
+  "content": "# Identitas pada gambar\nTabel Pru Hospital & Surgical Plus (Kartu Lama dengan Manfaat TERBATAS: SESUAI TABEL).\n# Isi\nRawat inap, ICU, dokter, operasi, aneka perawatan RS, juru rawat, ambulans, perawatan sebelum/sesudah rawat inap, pendamping anak, fisioterapi, rawat jalan, dan manfaat tambahan meninggal akibat kecelakaan.\n# Catatan\nNominal dalam ribuan rupiah. Versi/tanggal efektif tidak terlihat. Ini tabel yang berbeda dari PRUhospital & surgical cover, sehingga disimpan terpisah. Buka gambar untuk rincian angka sesuai plan.",
+  "attachment": {
+   "type": "image",
+   "url": "lib/img/hospital-surgical-plus-kartu-lama.webp"
+  },
+  "research": false,
+  "sources": [],
+  "updated": "2026-11-16",
+  "origin": "PRU Library lama",
+  "word": "H&S Plus"
+ },
+ {
+  "id": "material-prusehat-short",
+  "title": "PRUSehat: ringkasan manfaat singkat",
+  "category": "Produk Kesehatan",
+  "tags": [
+   "PRUSehat",
+   "ringkasan",
+   "Sehat A",
+   "Sehat B"
+  ],
+  "summary": "Ringkasan visual limit, kamar, ICU, operasi, kanker, dialisis, serta DBD/tifus.",
+  "content": "# Ringkasan manfaat\nLimit tahunan Sehat A Rp900 juta dan Sehat B Rp1 miliar pada gambar. Setiap manfaat mempunyai batas sendiri walaupun limit tahunan masih tersedia.\n- Perawatan sebelum dan sesudah rawat inap masing-masing hingga 30 dan 90 hari; batas Rp1,8 juta (A) atau Rp2,7 juta (B) per rawat inap.\n- DBD/tifus mengikuti kriteria hasil laboratorium dalam polis.\n# Cakupan ringkasan\nGambar ini versi singkat dan tidak memuat seluruh tanggungan sendiri atau pengecualian. Baca bersama brosur dan ringkasan lengkap.",
+  "attachment": {
+   "type": "image",
+   "url": "lib/img/prusehat-ringkasan-singkat.webp"
+  },
+  "research": false,
+  "sources": [],
+  "updated": "2026-11-16",
+  "origin": "PRU Library lama",
+  "word": "PRUSehat",
+  "hidden": true
+ },
+ {
+  "id": "material-pruwell-bronze",
+  "title": "PRUWell Medical: ringkasan Bronze A & B",
+  "category": "Produk Kesehatan",
+  "tags": [
+   "PRUWell",
+   "Bronze A",
+   "Bronze B",
+   "Saver",
+   "ringkasan"
+  ],
+  "summary": "Ringkasan: limit, kamar, pilihan Saver, dan hal yang perlu diperhatikan.",
+  "content": "# Plan Bronze pada materi\nManfaat | Bronze A | Bronze B\nLimit tahunan | Rp4 miliar | Rp5 miliar\nBatas harga kamar per hari | Rp600 ribu | Rp1,2 juta\nPRUWell Saver opsional per rawat inap | Rp4 juta | Rp5 juta\n# Hal penting pada gambar\n- Wilayah perlindungan Indonesia.\n- Kamar menggunakan kriteria plan atau batas harga, mana yang lebih besar.\n- Saver bersifat pilihan; pastikan sesuai ilustrasi.\n- Limit yang ditampilkan belum termasuk Booster opsional.\n- Cashless mengikuti persetujuan penjaminan dan bukan jaminan semua biaya dibayar.\n- Naik kamar dapat memengaruhi pembayaran secara proporsional.\n- Materi menyebut masa tunggu umum 30 hari kecuali kecelakaan, ketentuan 12 bulan untuk 18 penyakit tertentu, pengecualian kanker dalam 90 hari awal, dan kondisi sebelumnya.\n# Sumber pada gambar\nBrosur PRUWell Medical 08/25, halaman 2–6 dan 12–20. Ringkasan bukan seluruh ketentuan polis.",
+  "attachment": {
+   "type": "image",
+   "url": "lib/img/pruwell-bronze-ringkasan.webp"
+  },
+  "research": false,
+  "sources": [],
+  "updated": "2026-11-16",
+  "origin": "PRU Library lama",
+  "word": "PRUWell",
+  "hidden": true
+ },
+ {
+  "id": "material-prusehat-full",
+  "title": "PRUSehat: ringkasan manfaat & tanggungan sendiri",
+  "category": "Produk Kesehatan",
+  "tags": [
+   "PRUSehat",
+   "Sehat A",
+   "Sehat B",
+   "tanggungan sendiri",
+   "PRUPriority"
+  ],
+  "summary": "Ringkasan termasuk biaya pribadi per rawat inap dan pengecualian.",
+  "content": "# Tanggungan sendiri pada materi\nRumah sakit | Sehat A | Sehat B\nPRUPriority Hospitals | Rp1 juta | Rp2 juta\nDi luar PRUPriority Hospitals | Rp2,5 juta | Rp5 juta\n# Catatan\nAngka di atas per satu rawat inap sebelum manfaat dibayarkan, sebagaimana gambar. Biaya di atas batas manfaat atau yang tidak ditanggung tetap menjadi biaya pribadi.\n# Hal penting pada gambar\n- Cashless di RS rekanan Indonesia mengikuti persetujuan penjaminan.\n- Masa tunggu umum 30 hari kecuali kecelakaan; ketentuan 12 bulan untuk 18 penyakit tertentu.\n- Pengecualian kanker dengan gejala, diagnosis, atau pengobatan dalam 90 hari awal sesuai ketentuan polis.\n- Kondisi sebelumnya termasuk pengecualian.\n# Sumber pada gambar\nBrosur PRUSehat 11/25, halaman 3, 6–8, dan 16–17. Ringkasan bukan seluruh ketentuan polis.",
+  "attachment": {
+   "type": "image",
+   "url": "lib/img/prusehat-ringkasan-lengkap.webp"
+  },
+  "research": false,
+  "sources": [],
+  "updated": "2026-11-16",
+  "origin": "PRU Library lama",
+  "word": "PRUSehat",
+  "hidden": true
+ },
+ {
+  "id": "research-peta-produk-kritis",
+  "title": "Penyakit kritis: peta produk konvensional & syariah",
+  "category": "Produk Sakit Kritis",
+  "tags": [
+   "konvensional",
+   "syariah",
+   "PCB88",
+   "PCA",
+   "ESCC",
+   "CCB",
+   "PRUTop"
+  ],
+  "summary": "Peta keluarga produk dan rider, sumber resmi, serta perbedaan versi yang perlu diperiksa.",
+  "content": "# Riset 16 November 2026\n# 1. Peta produk: pilih polisnya sebelum menjawab\n\nNama penyakit saja belum cukup untuk menentukan manfaat. Cocokkan nama produk/rider, versi polis, definisi kondisi, dan manfaat yang dimiliki. Manfaat biaya rumah sakit berbeda dari santunan penyakit kritis; satu kasus dapat memerlukan pemeriksaan pada dua manfaat yang berbeda.\n\nProduk / keluarga | Jenis | Acuan tahap dan catatan\nPRUCritical Benefit 88 (PCB88) | Konvensional, produk mandiri | Brosur yang tertaut di halaman produk menyebut kondisi kritis tahap akhir; bukan tabel perlindungan tahap awal. [S1–S3]\nPRUCritical Amanah Basic / Plus (PCA) | Syariah, produk mandiri | Mengenal tahap awal dan tahap akhir. Di RIPLAY Basic, tahap awal mencakup stadium awal ATAU menengah menurut tabel produk. [S4–S5]\nPRUSolusi Kondisi Kritis Syariah | Syariah, produk mandiri | Manfaat utama 60 kondisi kritis tahap akhir. Ada santunan pemulihan tersendiri dengan syarat khusus; jangan disamakan dengan tabel early-stage PCA. [S6]\nPRUEarly Stage Crisis Cover Plus | Konvensional, rider | Sumber resmi arsip menjelaskan perlindungan awal, menengah, dan akhir; cek definisi serta versi rider pada polis. [S7]\nPRUEarly Stage Crisis Cover Plus Syariah | Syariah, rider | Brosur 10/22 menjelaskan tiga tahap dan hingga 119 penyakit/kondisi. Jangan menghitungnya sebagai 119 penyakit unik tahap akhir. [S8]\nPRUCrisis Cover Benefit Plus 61 | Konvensional, rider | Brosur 10/22 menempatkan perlindungan 61 kondisi kritis pada stadium akhir atau meninggal dunia. [S9]\nPRUCrisis Cover Benefit Plus Syariah 61 | Syariah, rider | Brosur 10/22 juga menyebut 61 kondisi kritis stadium akhir atau meninggal dunia. [S10]\nPRUTotal Critical Protection / Syariah (PRUTop) | Rider konvensional / syariah | Perlindungan berbasis kriteria kondisi; jangan mengubah label major/minor menjadi stadium kanker. Periksa kombinasi rider utama dan versi polis. [S11–S12]\nPRUJuvenile Crisis Cover / Syariah | Rider khusus anak | Sumber arsip menyebut 32 kondisi khas anak. Gunakan tabel juvenile dan batas usia sendiri, bukan tabel dewasa. [S13, S24]\n\nRider lama dicantumkan agar kamu bisa membaca polis existing; keberadaan brosur publik tidak memastikan produk masih dijual atau bisa ditambahkan ke polis baru. Peta ini mencakup keluarga yang ditemukan relevan untuk pertanyaanmu, bukan jaminan inventaris seluruh varian kanal, rider pembebasan premi, dan polis historis.\n\n### Perbedaan versi yang sudah ditemukan\n\nHalaman PCB88 menyebut 60 kondisi kritis, sedangkan brosur dan RIPLAY 2026 yang ditautkannya menyebut 61; angioplasti juga ditampilkan sebagai manfaat tersendiri. Jangan memilih angka secara otomatis: cocokkan dokumen yang menjadi bagian polis. [S1–S3]\n\nPada PCA, halaman resmi mencantumkan santunan tahap awal 25% dengan maksimum Rp1 miliar, serta tahap akhir 100% atau sisa santunan setelah pembayaran tahap awal. Nilai tahap awal bukan pola umum untuk semua produk Prudential. [S4]\n\n\n# Sumber dan batas penggunaan\nBuka file riset untuk seluruh tautan sumber resmi, tanggal, dan catatan verifikasi. Bagian medical memerlukan tabel underwriting internal terkini.\n# Daftar sumber\n\nSumber publik diperiksa 16 November 2026. Versi arsip dicantumkan apa adanya; jangan dianggap ketentuan penjualan terbaru. Sumber S19 dan S20 adalah salinan unggahanmu, tersedia di library.\n\n- [S1: Halaman produk PCB88](https://www.prudential.co.id/id/products/asuransi-penyakit-kritis/prucritical-benefit-88/)\n- [S2: Brosur PCB88 yang tertaut di halaman produk](https://www.prudential.co.id/content/dam/prudential-aem-lbu/plai/pdf/Brochure-PRUCritical-Benefit-88-PCB88.pdf)\n- [S3: RIPLAY PCB88 yang tertaut di halaman produk](https://www.prudential.co.id/content/dam/prudential-aem-lbu/plai/pdf/product-summary-prucritical-benefit-88-v2.pdf)\n- [S4: Halaman PCA, termasuk tautan RIPLAY Basic dan Plus](https://www.prudentialsyariah.co.id/id/products/asuransi-penyakit-kritis/prucritical-amanah/)\n- [S5: RIPLAY PCA Basic, berkas 05/05/2026; tabel PDF hlm. 15–17](https://www.prudentialsyariah.co.id/content/dam/prudential-aem-lbu/psla/files/PADK37%28PCA%20Basic%20-%20RIPLAY%20Umum%29%20-%2005052026.pdf)\n- [S6: RIPLAY PRUSolusi Kondisi Kritis Syariah, berkas 07/05/2025](https://www.prudentialsyariah.co.id/export/sites/syariahcorp-id/id/.galleries/pdf/product/FA-RIPLAY-PRUSolusi-Kondisi-Kritis-Syariah-250507.pdf)\n- [S7: PRUSatellite Jan–Apr 2016: ESCC Plus, arsip](https://www.prudential.co.id/export/sites/prudential-id/id/.galleries/pdf/prusatellite/prusatellite-x1-2016.pdf)\n- [S8: Brosur ESCC Plus Syariah 904/DR/BRCH/10/22, arsip](https://www.prudentialsyariah.co.id/export/sites/syariahcorp-id/id/.galleries/pdf/product/Brochure-PRUEarly-Stage-Crisis-Cover-Plus-Syariah-221123.pdf)\n- [S9: Brosur CCB Plus 61 985/DR/BRCH/10/22, arsip](https://www.prudential.co.id/export/sites/prudential-id/id/.galleries/pdf/05-brochure-ccb-plus-61-2017-september-medium.pdf)\n- [S10: Brosur CCB Plus Syariah 61 907/DR/BRCH/10/22, arsip](https://www.prudentialsyariah.co.id/export/sites/syariahcorp-id/id/.galleries/pdf/product/Brochure-PRUCrisis-Cover-Benefit-Plus-Syariah-61-221129.pdf)\n- [S11: Artikel resmi: pengenalan PRUTotal Critical Protection](https://www.prudential.co.id/id/knowledge-corner/pahami-cerita-asuransi/apa-itu-asuransi-kesehatan-beda-jenis-beda-pula-manfaat-perlindungannya/)\n- [S12: Artikel resmi: PRUTop Syariah dan kondisi major/minor](https://www.prudentialsyariah.co.id/id/wujudkan-keberkahan/article/keunggulan-asuransi-penyakit-kritis-syariah/)\n- [S13: Ringkasan rider PRULink Generasi Baru, arsip Maret 2019](https://www.prudential.co.id/export/sites/prudential-id/id/.galleries/pdf/product/prulink-generasi-baru-rider-psgbrider-200110.pdf)\n- [S14: Daftar kondisi CCB Plus 61, arsip](https://www.prudential.co.id/export/sites/prudential-id/id/.galleries/pdf/product/prucrisis-cover-benefit-plus-61-list-of-illness-brosur.pdf)\n- [S15: RIPLAY PRUWell Medical 2026; pengecualian PDF hlm. 5](https://www.prudential.co.id/content/dam/prudential-aem-lbu/plai/pdf/ps-pruwell-medical-v2.pdf)\n- [S16: Halaman PRUWell Medical Syariah](https://www.prudentialsyariah.co.id/id/products/asuransi-kesehatan/pruwell-medical-syariah/)\n- [S17: Tabel Non Medical Limit Februari 2021, arsip](https://www.prudential.co.id/export/sites/prudential-id/id/.galleries/images/agency-comms-flyer/Tabel-Non-Medical-Limit-2021.pdf)\n- [S18: Daftar panel Jabodetabek 2024, arsip; bukan tabel penentuan paket](https://www.prudentialsyariah.co.id/content/dam/prudential-aem-lbu/psla/files/List-Medical-Panel-Jabodetabek-240802.pdf)\n- [S19: Brosur PRUSehat unggahan 11/25](assets/materials/brosur-prusehat.pdf)\n- [S20: Brosur PRUWell Medical unggahan 08/25](assets/materials/brosur-pruwell-medical.pdf)\n- [S21: Halaman PRUWell Health Syariah](https://www.prudentialsyariah.co.id/id/products/asuransi-kesehatan/pruwell-health-syariah/)\n- [S22: Siaran pers pneumonia, 5 September 2023; bukan ketentuan polis](https://www.prudential.co.id/id/about-us/berita/siaran-pers/kasus-pneumonia-melonjak-prudential-indonesia-dukung-pemerintah-tekan-angka-kasus-pneumonia-lewat-vaksinasi/)\n- [S23: Kumpulan testimoni resmi; bukan ketentuan polis](https://www.prudential.co.id/id/knowledge-corner/pahami-cerita-asuransi/)\n- [S24: Brosur PRUJuvenile Crisis Cover Syariah, arsip 2022](https://www.prudentialsyariah.co.id/export/sites/syariahcorp-id/id/.galleries/pdf/product/Brochure-PRUJuvenile-Crisis-Cover-Syariah-221129.pdf)\n\n### Bagian yang masih memerlukan sumber tambahan\n\n- Tabel medical underwriting terkini per produk/plan/kanal dan komposisi resmi MED1/MED27.\n- Definisi kondisi kritis lengkap dari polis/rider yang benar-benar dimiliki calon nasabah; contoh dalam catatan ini belum mencakup seluruh kondisi.\n- Konfirmasi status penjualan rider historis dan ketentuan perubahan polis yang relevan.\n",
+  "attachment": null,
+  "research": true,
+  "sources": [],
+  "updated": "2026-11-16",
+  "origin": "PRU Library lama",
+  "word": "Peta Kritis"
+ },
+ {
+  "id": "research-tahap-penyakit-kritis",
+  "title": "Penyakit kritis: contoh tahap awal, menengah & akhir",
+  "category": "Produk Sakit Kritis",
+  "tags": [
+   "tahap awal",
+   "tahap akhir",
+   "stadium",
+   "PCA",
+   "ginjal",
+   "jantung"
+  ],
+  "summary": "Contoh dari PCA Basic, bukan daftar universal atau pengganti definisi kondisi dalam polis.",
+  "content": "# Riset 16 November 2026\n# 2. Contoh tahap awal, menengah, dan akhir\n\n“Tahap satu” pada percakapan sehari-hari belum tentu sama dengan kategori tahap awal dalam polis. Pada PCA, kategori tahap awal bahkan mencakup stadium menengah. Stadium klinis kanker juga tidak dapat langsung dipetakan menjadi klaim tanpa definisi polis. [S5]\n\nBerikut contoh pilihan dari tabel PCA Basic, PDF halaman 16 (penomoran halaman file). Istilah dipersingkat untuk belajar; tabel asli dan definisi polis tetap diperlukan. Ini bukan daftar lengkap dan bukan ambang diagnosis klaim. [S5]\n\nKategori PCA Basic | Contoh stadium awal | Contoh stadium menengah | Contoh tahap akhir / stadium lanjut\nGinjal | Operasi pengangkatan satu ginjal | Gangguan ginjal kronis | Kegagalan fungsi ginjal\nJantung | Implantasi pacemaker | Implantasi defibrilator | Infark / serangan jantung menurut definisi polis\nPenglihatan | Kehilangan penglihatan sebelah mata | Retinitis pigmentosa | Kebutaan total\nLuka bakar | Derajat kategori ringan menurut polis | Kategori sedang menurut polis | Kategori berat menurut polis\nKanker | Karsinoma in situ organ tertentu; beberapa kanker awal tertentu | Kondisi tertentu seperti in situ dengan pembedahan radikal | Kanker yang memenuhi definisi kategori lanjut dalam polis\n\nKata “kronis”, “berat”, atau “stadium 1” pada diagnosis dokter belum membuktikan bahwa persyaratan kontrak terpenuhi. Dokumen diagnosis, hasil penunjang, jenis tindakan, serta definisi manfaat perlu dicocokkan. Jangan menyatakan kanker stadium 1 pasti masuk, atau semua kanker harus stadium 4 dahulu.\n\n### Contoh pada produk konvensional\n\nPada daftar CCB Plus 61 terdapat antara lain stroke, serangan jantung, gagal ginjal, kanker, dan kelumpuhan. Brosur rider ini mengelompokkan perlindungannya pada stadium akhir; nama diagnosis tetap harus memenuhi definisi polis. Contoh pada tabel PCA di atas tidak otomatis merupakan tabel CCB atau ESCC. [S9, S14]\n\nUntuk ESCC Plus konvensional, sumber arsip 2016 menjabarkan 38 kondisi stadium awal, 26 menengah, dan 48 akhir, ditambah manfaat tertentu lainnya. Angka tersebut berguna untuk mengenali struktur produk versi sumber, bukan daftar ketentuan semua ESCC. Nama kondisi dan batas medis tahap awal/akhir pada polis ESCC yang kamu gunakan masih perlu dicocokkan dengan tabel pertanggungan polisnya. [S7]\n\n### Akses daftar lengkap sesuai produk\n\n- PCA Basic: buka tabel pada bagian akhir RIPLAY resmi, PDF halaman 15–17. [S5]\n- PCA Plus: gunakan RIPLAY Plus dari halaman produk; jangan hanya mengandalkan tabel Basic. [S4]\n- CCB Plus 61: tersedia daftar kondisi resmi tersendiri; definisi dan ketentuan tetap ada di polis. [S14]\n- ESCC Plus dan versi syariah: gunakan tabel pertanggungan di polis masing-masing. Brosur singkat tidak menyediakan seluruh ambang medis. [S7–S8]\n\n\n# Sumber dan batas penggunaan\nBuka file riset untuk seluruh tautan sumber resmi, tanggal, dan catatan verifikasi. Bagian medical memerlukan tabel underwriting internal terkini.\n# Daftar sumber\n\nSumber publik diperiksa 16 November 2026. Versi arsip dicantumkan apa adanya; jangan dianggap ketentuan penjualan terbaru. Sumber S19 dan S20 adalah salinan unggahanmu, tersedia di library.\n\n- [S1: Halaman produk PCB88](https://www.prudential.co.id/id/products/asuransi-penyakit-kritis/prucritical-benefit-88/)\n- [S2: Brosur PCB88 yang tertaut di halaman produk](https://www.prudential.co.id/content/dam/prudential-aem-lbu/plai/pdf/Brochure-PRUCritical-Benefit-88-PCB88.pdf)\n- [S3: RIPLAY PCB88 yang tertaut di halaman produk](https://www.prudential.co.id/content/dam/prudential-aem-lbu/plai/pdf/product-summary-prucritical-benefit-88-v2.pdf)\n- [S4: Halaman PCA, termasuk tautan RIPLAY Basic dan Plus](https://www.prudentialsyariah.co.id/id/products/asuransi-penyakit-kritis/prucritical-amanah/)\n- [S5: RIPLAY PCA Basic, berkas 05/05/2026; tabel PDF hlm. 15–17](https://www.prudentialsyariah.co.id/content/dam/prudential-aem-lbu/psla/files/PADK37%28PCA%20Basic%20-%20RIPLAY%20Umum%29%20-%2005052026.pdf)\n- [S6: RIPLAY PRUSolusi Kondisi Kritis Syariah, berkas 07/05/2025](https://www.prudentialsyariah.co.id/export/sites/syariahcorp-id/id/.galleries/pdf/product/FA-RIPLAY-PRUSolusi-Kondisi-Kritis-Syariah-250507.pdf)\n- [S7: PRUSatellite Jan–Apr 2016: ESCC Plus, arsip](https://www.prudential.co.id/export/sites/prudential-id/id/.galleries/pdf/prusatellite/prusatellite-x1-2016.pdf)\n- [S8: Brosur ESCC Plus Syariah 904/DR/BRCH/10/22, arsip](https://www.prudentialsyariah.co.id/export/sites/syariahcorp-id/id/.galleries/pdf/product/Brochure-PRUEarly-Stage-Crisis-Cover-Plus-Syariah-221123.pdf)\n- [S9: Brosur CCB Plus 61 985/DR/BRCH/10/22, arsip](https://www.prudential.co.id/export/sites/prudential-id/id/.galleries/pdf/05-brochure-ccb-plus-61-2017-september-medium.pdf)\n- [S10: Brosur CCB Plus Syariah 61 907/DR/BRCH/10/22, arsip](https://www.prudentialsyariah.co.id/export/sites/syariahcorp-id/id/.galleries/pdf/product/Brochure-PRUCrisis-Cover-Benefit-Plus-Syariah-61-221129.pdf)\n- [S11: Artikel resmi: pengenalan PRUTotal Critical Protection](https://www.prudential.co.id/id/knowledge-corner/pahami-cerita-asuransi/apa-itu-asuransi-kesehatan-beda-jenis-beda-pula-manfaat-perlindungannya/)\n- [S12: Artikel resmi: PRUTop Syariah dan kondisi major/minor](https://www.prudentialsyariah.co.id/id/wujudkan-keberkahan/article/keunggulan-asuransi-penyakit-kritis-syariah/)\n- [S13: Ringkasan rider PRULink Generasi Baru, arsip Maret 2019](https://www.prudential.co.id/export/sites/prudential-id/id/.galleries/pdf/product/prulink-generasi-baru-rider-psgbrider-200110.pdf)\n- [S14: Daftar kondisi CCB Plus 61, arsip](https://www.prudential.co.id/export/sites/prudential-id/id/.galleries/pdf/product/prucrisis-cover-benefit-plus-61-list-of-illness-brosur.pdf)\n- [S15: RIPLAY PRUWell Medical 2026; pengecualian PDF hlm. 5](https://www.prudential.co.id/content/dam/prudential-aem-lbu/plai/pdf/ps-pruwell-medical-v2.pdf)\n- [S16: Halaman PRUWell Medical Syariah](https://www.prudentialsyariah.co.id/id/products/asuransi-kesehatan/pruwell-medical-syariah/)\n- [S17: Tabel Non Medical Limit Februari 2021, arsip](https://www.prudential.co.id/export/sites/prudential-id/id/.galleries/images/agency-comms-flyer/Tabel-Non-Medical-Limit-2021.pdf)\n- [S18: Daftar panel Jabodetabek 2024, arsip; bukan tabel penentuan paket](https://www.prudentialsyariah.co.id/content/dam/prudential-aem-lbu/psla/files/List-Medical-Panel-Jabodetabek-240802.pdf)\n- [S19: Brosur PRUSehat unggahan 11/25](assets/materials/brosur-prusehat.pdf)\n- [S20: Brosur PRUWell Medical unggahan 08/25](assets/materials/brosur-pruwell-medical.pdf)\n- [S21: Halaman PRUWell Health Syariah](https://www.prudentialsyariah.co.id/id/products/asuransi-kesehatan/pruwell-health-syariah/)\n- [S22: Siaran pers pneumonia, 5 September 2023; bukan ketentuan polis](https://www.prudential.co.id/id/about-us/berita/siaran-pers/kasus-pneumonia-melonjak-prudential-indonesia-dukung-pemerintah-tekan-angka-kasus-pneumonia-lewat-vaksinasi/)\n- [S23: Kumpulan testimoni resmi; bukan ketentuan polis](https://www.prudential.co.id/id/knowledge-corner/pahami-cerita-asuransi/)\n- [S24: Brosur PRUJuvenile Crisis Cover Syariah, arsip 2022](https://www.prudentialsyariah.co.id/export/sites/syariahcorp-id/id/.galleries/pdf/product/Brochure-PRUJuvenile-Crisis-Cover-Syariah-221129.pdf)\n\n### Bagian yang masih memerlukan sumber tambahan\n\n- Tabel medical underwriting terkini per produk/plan/kanal dan komposisi resmi MED1/MED27.\n- Definisi kondisi kritis lengkap dari polis/rider yang benar-benar dimiliki calon nasabah; contoh dalam catatan ini belum mencakup seluruh kondisi.\n- Konfirmasi status penjualan rider historis dan ketentuan perubahan polis yang relevan.\n",
+  "attachment": null,
+  "research": true,
+  "sources": [],
+  "updated": "2026-11-16",
+  "origin": "PRU Library lama",
+  "word": "Tahap Kritis"
+ },
+ {
+  "id": "research-medical-underwriting",
+  "title": "Medical check-up: cheatsheet & verifikasi tabel umur",
+  "category": "Underwriting",
+  "tags": [
+   "medical",
+   "MED1",
+   "MED27",
+   "usia",
+   "underwriting"
+  ],
+  "summary": "Tabel umur pada chat belum terverifikasi sebagai aturan umum. Pelajari cara mengecek kebutuhan medical.",
+  "content": "# Riset 16 November 2026\n# 3. Cheatsheet medical check-up: status tabel umur di chat\n\nKesimpulan riset: aturan “di bawah 55 bebas medical; 55–64 MED1; 65–74 MED27” BELUM terverifikasi sebagai aturan umum yang berlaku sekarang. Simpan sebagai catatan percakapan yang perlu dicocokkan dengan produk, plan, dan tabel underwriting terbaru.\n\nKelompok usia dalam chat | Klaim pada chat, belum diverifikasi | Cara pakai yang benar saat ini\nDi bawah 55 | Tidak perlu medical | Jangan menjanjikan bebas medical; periksa produk/plan, hasil pengisian kesehatan, dan instruksi underwriting\n55–64 | MED1: tensi dan wawancara dokter | Kode dan isi paket perlu dikonfirmasi pada instruksi pemeriksaan resmi untuk pengajuan tersebut\n65–74 | MED27: tensi, cek darah, wawancara dokter | Jangan menganggap cek darah tertentu sudah cukup; ikuti daftar tes yang benar-benar diminta\n\nSumber resmi PRUWell Medical menjelaskan kemungkinan pemeriksaan melalui rumah sakit/laboratorium yang ditunjuk; PRUWell Medical Syariah menyebut pemeriksaan sesuai plan dan usia apabila dipersyaratkan. Ini mendukung pemeriksaan berbasis pengajuan, bukan hanya satu batas usia. [S15–S16]\n\nContoh konkret pembeda: RIPLAY PCB88 2026 mencantumkan seleksi risiko Full Underwriting dengan pemeriksaan kesehatan. Jadi patokan “semua yang di bawah 55 tidak medical” tidak boleh diterapkan lintas produk. Dokumen yang sama menyebut masa tunggu 90 hari, bukan aturan umum 30 hari produk kesehatan. [S3, PDF hlm. 1]\n\nTabel Non Medical Limit Februari 2021 yang tersedia di situs resmi juga memperhitungkan total risiko dan kategori tertentu. Dokumen itu arsip, bukan dasar menerapkan paket pemeriksaan untuk pengajuan November 2026. Adanya nama MED1–MED27 pada daftar panel hanya menunjukkan layanan yang tersedia, bukan aturan umur atau komposisi tes terkini. [S17–S18]\n\n### Data yang perlu disiapkan sebelum menentukan medical\n\n- Nama produk, rider, plan, kanal penjualan, dan jenis pengajuan: baru, pemulihan, peningkatan manfaat, atau konversi.\n- Tanggal lahir dan basis umur yang digunakan produk: usia sebenarnya atau ulang tahun berikutnya.\n- Nilai pertanggungan/santunan dan informasi polis lain yang diminta sistem.\n- Riwayat kesehatan, obat, hasil pemeriksaan sebelumnya, serta jawaban SPAJ yang lengkap.\n- Hasil instruksi underwriting: kode paket, nama tes, panel, masa berlaku hasil, dan kebutuhan pemeriksaan tambahan.\n\nNon-medical bukan berarti tidak perlu mengungkap riwayat kesehatan. Kode MED1 dan MED27 tidak boleh diisi hanya dari ingatan atau chat. Yang masih perlu dilengkapi: tabel underwriting internal terbaru untuk setiap produk/plan dan daftar isi paket pemeriksaan yang berlaku.\n\nKalimat untuk calon nasabah: “Kebutuhan pemeriksaan ditentukan setelah kita cocokkan produk, plan, usia, dan data pengajuannya. Saya cek dulu instruksi underwriting supaya pemeriksaannya tepat.”\n\n\n# Sumber dan batas penggunaan\nBuka file riset untuk seluruh tautan sumber resmi, tanggal, dan catatan verifikasi. Bagian medical memerlukan tabel underwriting internal terkini.\n# Daftar sumber\n\nSumber publik diperiksa 16 November 2026. Versi arsip dicantumkan apa adanya; jangan dianggap ketentuan penjualan terbaru. Sumber S19 dan S20 adalah salinan unggahanmu, tersedia di library.\n\n- [S1: Halaman produk PCB88](https://www.prudential.co.id/id/products/asuransi-penyakit-kritis/prucritical-benefit-88/)\n- [S2: Brosur PCB88 yang tertaut di halaman produk](https://www.prudential.co.id/content/dam/prudential-aem-lbu/plai/pdf/Brochure-PRUCritical-Benefit-88-PCB88.pdf)\n- [S3: RIPLAY PCB88 yang tertaut di halaman produk](https://www.prudential.co.id/content/dam/prudential-aem-lbu/plai/pdf/product-summary-prucritical-benefit-88-v2.pdf)\n- [S4: Halaman PCA, termasuk tautan RIPLAY Basic dan Plus](https://www.prudentialsyariah.co.id/id/products/asuransi-penyakit-kritis/prucritical-amanah/)\n- [S5: RIPLAY PCA Basic, berkas 05/05/2026; tabel PDF hlm. 15–17](https://www.prudentialsyariah.co.id/content/dam/prudential-aem-lbu/psla/files/PADK37%28PCA%20Basic%20-%20RIPLAY%20Umum%29%20-%2005052026.pdf)\n- [S6: RIPLAY PRUSolusi Kondisi Kritis Syariah, berkas 07/05/2025](https://www.prudentialsyariah.co.id/export/sites/syariahcorp-id/id/.galleries/pdf/product/FA-RIPLAY-PRUSolusi-Kondisi-Kritis-Syariah-250507.pdf)\n- [S7: PRUSatellite Jan–Apr 2016: ESCC Plus, arsip](https://www.prudential.co.id/export/sites/prudential-id/id/.galleries/pdf/prusatellite/prusatellite-x1-2016.pdf)\n- [S8: Brosur ESCC Plus Syariah 904/DR/BRCH/10/22, arsip](https://www.prudentialsyariah.co.id/export/sites/syariahcorp-id/id/.galleries/pdf/product/Brochure-PRUEarly-Stage-Crisis-Cover-Plus-Syariah-221123.pdf)\n- [S9: Brosur CCB Plus 61 985/DR/BRCH/10/22, arsip](https://www.prudential.co.id/export/sites/prudential-id/id/.galleries/pdf/05-brochure-ccb-plus-61-2017-september-medium.pdf)\n- [S10: Brosur CCB Plus Syariah 61 907/DR/BRCH/10/22, arsip](https://www.prudentialsyariah.co.id/export/sites/syariahcorp-id/id/.galleries/pdf/product/Brochure-PRUCrisis-Cover-Benefit-Plus-Syariah-61-221129.pdf)\n- [S11: Artikel resmi: pengenalan PRUTotal Critical Protection](https://www.prudential.co.id/id/knowledge-corner/pahami-cerita-asuransi/apa-itu-asuransi-kesehatan-beda-jenis-beda-pula-manfaat-perlindungannya/)\n- [S12: Artikel resmi: PRUTop Syariah dan kondisi major/minor](https://www.prudentialsyariah.co.id/id/wujudkan-keberkahan/article/keunggulan-asuransi-penyakit-kritis-syariah/)\n- [S13: Ringkasan rider PRULink Generasi Baru, arsip Maret 2019](https://www.prudential.co.id/export/sites/prudential-id/id/.galleries/pdf/product/prulink-generasi-baru-rider-psgbrider-200110.pdf)\n- [S14: Daftar kondisi CCB Plus 61, arsip](https://www.prudential.co.id/export/sites/prudential-id/id/.galleries/pdf/product/prucrisis-cover-benefit-plus-61-list-of-illness-brosur.pdf)\n- [S15: RIPLAY PRUWell Medical 2026; pengecualian PDF hlm. 5](https://www.prudential.co.id/content/dam/prudential-aem-lbu/plai/pdf/ps-pruwell-medical-v2.pdf)\n- [S16: Halaman PRUWell Medical Syariah](https://www.prudentialsyariah.co.id/id/products/asuransi-kesehatan/pruwell-medical-syariah/)\n- [S17: Tabel Non Medical Limit Februari 2021, arsip](https://www.prudential.co.id/export/sites/prudential-id/id/.galleries/images/agency-comms-flyer/Tabel-Non-Medical-Limit-2021.pdf)\n- [S18: Daftar panel Jabodetabek 2024, arsip; bukan tabel penentuan paket](https://www.prudentialsyariah.co.id/content/dam/prudential-aem-lbu/psla/files/List-Medical-Panel-Jabodetabek-240802.pdf)\n- [S19: Brosur PRUSehat unggahan 11/25](assets/materials/brosur-prusehat.pdf)\n- [S20: Brosur PRUWell Medical unggahan 08/25](assets/materials/brosur-pruwell-medical.pdf)\n- [S21: Halaman PRUWell Health Syariah](https://www.prudentialsyariah.co.id/id/products/asuransi-kesehatan/pruwell-health-syariah/)\n- [S22: Siaran pers pneumonia, 5 September 2023; bukan ketentuan polis](https://www.prudential.co.id/id/about-us/berita/siaran-pers/kasus-pneumonia-melonjak-prudential-indonesia-dukung-pemerintah-tekan-angka-kasus-pneumonia-lewat-vaksinasi/)\n- [S23: Kumpulan testimoni resmi; bukan ketentuan polis](https://www.prudential.co.id/id/knowledge-corner/pahami-cerita-asuransi/)\n- [S24: Brosur PRUJuvenile Crisis Cover Syariah, arsip 2022](https://www.prudentialsyariah.co.id/export/sites/syariahcorp-id/id/.galleries/pdf/product/Brochure-PRUJuvenile-Crisis-Cover-Syariah-221129.pdf)\n\n### Bagian yang masih memerlukan sumber tambahan\n\n- Tabel medical underwriting terkini per produk/plan/kanal dan komposisi resmi MED1/MED27.\n- Definisi kondisi kritis lengkap dari polis/rider yang benar-benar dimiliki calon nasabah; contoh dalam catatan ini belum mencakup seluruh kondisi.\n- Konfirmasi status penjualan rider historis dan ketentuan perubahan polis yang relevan.\n",
+  "attachment": null,
+  "research": true,
+  "sources": [],
+  "updated": "2026-11-16",
+  "origin": "PRU Library lama",
+  "word": "MCU"
+ },
+ {
+  "id": "research-penyakit-umum-masa-tunggu",
+  "title": "Penyakit umum: masa tunggu 30 hari & contoh kasus",
+  "category": "Klaim",
+  "tags": [
+   "30 hari",
+   "18 penyakit",
+   "pneumonia",
+   "DBD",
+   "tifus",
+   "syariah"
+  ],
+  "summary": "Contoh untuk belajar; lewat 30 hari bukan jaminan otomatis pembayaran klaim.",
+  "content": "# Riset 16 November 2026\n# 4. Contoh penyakit umum setelah masa tunggu 30 hari\n\nTidak ada satu daftar universal “sakit biasa pasti di-cover setelah 30 hari”. Lewat masa tunggu umum berarti salah satu persyaratan waktu telah terlewati; manfaat, pengecualian, kondisi sebelumnya, kebutuhan medis, limit, dan tanggungan sendiri tetap diperiksa.\n\nProduk yang diperiksa | Temuan tentang masa tunggu | Batas penggunaan\nPRUSehat, brosur unggahan 11/25 | Umum 30 hari, pengecualian kecelakaan; ketentuan 18 penyakit dalam 12 bulan; klausul kanker 90 hari | Gunakan bersama polis dan versi brosur tersebut [S19]\nPRUWell Medical, brosur unggahan 08/25 | Memuat pola 30 hari / 12 bulan / 90 hari tersebut | Jangan mengabaikan endorsement atau perubahan versi [S20]\nPRUWell Medical Syariah | Halaman resmi menjelaskan umum 30 hari, kanker 90 hari, serta penyakit tertentu dan HIV/AIDS 12 bulan ketika ketentuan itu berlaku | Ikuti tanggal mulai, pemulihan, peningkatan manfaat, dan polis yang relevan [S16]\nPRUWell Health Syariah | Halaman resmi memuat ketentuan waktu yang serupa | Ini rider tersendiri, bukan PRUSehat atau PCA [S21]\n\nKetentuan ini tidak boleh dipindahkan ke manfaat santunan penyakit kritis. Contohnya, PRUSolusi Kondisi Kritis Syariah memiliki masa tunggu 90 hari untuk manfaat kondisi kritis dan santunan pemulihan pada RIPLAY yang dirujuk. [S6]\n\n### Contoh untuk belajar, BUKAN daftar jaminan klaim\n\nPerbandingan berikut adalah inferensi dari nama kategori pada tabel 18 penyakit tertentu PRUWell Medical 2026 dan materi yang kamu unggah. Diagnosis lengkap dan komplikasi dapat mengubah penilaian. Sumber edukasi/testimoni resmi hanya membuktikan ada kasus atau pembahasan terkait, bukan janji manfaat polis tertentu. [S15, S22–S23]\n\nContoh kasus | Mengapa relevan sebagai contoh | Apa yang tetap harus diperiksa\nPneumonia / bronkopneumonia akut | Namanya tidak tercantum sebagai kategori tersendiri dalam tabel 18 yang diperiksa; Prudential pernah melaporkan klaim pneumonia | Penyebab bukan TBC atau komplikasi kondisi yang dikecualikan; indikasi rawat inap dan riwayat sebelumnya\nEnterokolitis / gastroenteritis akut dengan kebutuhan perawatan | Berbeda dari kategori tukak lambung/duodenum pada daftar tersebut; ada testimoni enterokolitis akut di situs resmi | Diagnosis pasti, kebutuhan medis, hidrasi/perawatan, dan apakah terkait kondisi yang dikecualikan\nDemam berdarah yang memerlukan rawat inap | Tidak disebut sebagai kategori tersendiri dalam tabel 18 yang diperiksa | Bukti diagnosis, manfaat rawat inap, limit; manfaat rawat jalan PRUSehat memiliki kriteria tersendiri\nTifus yang memerlukan rawat inap | Tidak disebut sebagai kategori tersendiri dalam tabel 18 yang diperiksa | Diagnosis dan bukti penunjang, kebutuhan rawat inap, riwayat; jangan menganggap semua demam adalah tifus\n\nBatuk, flu ringan, atau konsultasi rawat jalan biasa tidak otomatis menjadi manfaat rawat inap. “Di luar 18” juga tidak berarti di luar seluruh pengecualian. Riwayat gejala sebelum polis, pengecualian khusus, atau hubungan dengan penyakit tertentu tetap dapat relevan.\n\n### Daftar kerja 18 kategori: rujukan PRUWell Medical 2026\n\nRingkasan kategori, bukan pengganti redaksi polis: hernia; tumor jinak/benjolan/kista/pembesaran jaringan; TBC; wasir; tonsil/adenoid kronis atau perlu operasi; kelainan hidung/sinus; tiroid; histerektomi; hipertensi; kardiovaskular; fistula anus; batu empedu; batu ginjal/saluran kemih/kandung kemih; katarak; tukak lambung/duodenum; kelainan reproduksi; diskus tulang belakang menonjol; diabetes. Klausul juga mencakup komplikasi sesuai redaksi sumber. [S15, PDF hlm. 5]\n\nInfografik terpisah yang kamu unggah menyebut 6 bulan. Identitas produk/versinya tidak jelas; gunakan sebagai materi yang perlu dikonfirmasi, bukan ketentuan kedua brosur kesehatan di library.\n\nKalimat untuk nasabah: “Penyakit ini bisa dinilai lewat manfaat yang sesuai setelah persyaratan waktunya terpenuhi. Saya cocokkan dulu diagnosis, riwayat, dan ketentuan polis; kepastian pembayaran mengikuti penilaian klaim.”\n\n\n# Sumber dan batas penggunaan\nBuka file riset untuk seluruh tautan sumber resmi, tanggal, dan catatan verifikasi. Bagian medical memerlukan tabel underwriting internal terkini.\n# Daftar sumber\n\nSumber publik diperiksa 16 November 2026. Versi arsip dicantumkan apa adanya; jangan dianggap ketentuan penjualan terbaru. Sumber S19 dan S20 adalah salinan unggahanmu, tersedia di library.\n\n- [S1: Halaman produk PCB88](https://www.prudential.co.id/id/products/asuransi-penyakit-kritis/prucritical-benefit-88/)\n- [S2: Brosur PCB88 yang tertaut di halaman produk](https://www.prudential.co.id/content/dam/prudential-aem-lbu/plai/pdf/Brochure-PRUCritical-Benefit-88-PCB88.pdf)\n- [S3: RIPLAY PCB88 yang tertaut di halaman produk](https://www.prudential.co.id/content/dam/prudential-aem-lbu/plai/pdf/product-summary-prucritical-benefit-88-v2.pdf)\n- [S4: Halaman PCA, termasuk tautan RIPLAY Basic dan Plus](https://www.prudentialsyariah.co.id/id/products/asuransi-penyakit-kritis/prucritical-amanah/)\n- [S5: RIPLAY PCA Basic, berkas 05/05/2026; tabel PDF hlm. 15–17](https://www.prudentialsyariah.co.id/content/dam/prudential-aem-lbu/psla/files/PADK37%28PCA%20Basic%20-%20RIPLAY%20Umum%29%20-%2005052026.pdf)\n- [S6: RIPLAY PRUSolusi Kondisi Kritis Syariah, berkas 07/05/2025](https://www.prudentialsyariah.co.id/export/sites/syariahcorp-id/id/.galleries/pdf/product/FA-RIPLAY-PRUSolusi-Kondisi-Kritis-Syariah-250507.pdf)\n- [S7: PRUSatellite Jan–Apr 2016: ESCC Plus, arsip](https://www.prudential.co.id/export/sites/prudential-id/id/.galleries/pdf/prusatellite/prusatellite-x1-2016.pdf)\n- [S8: Brosur ESCC Plus Syariah 904/DR/BRCH/10/22, arsip](https://www.prudentialsyariah.co.id/export/sites/syariahcorp-id/id/.galleries/pdf/product/Brochure-PRUEarly-Stage-Crisis-Cover-Plus-Syariah-221123.pdf)\n- [S9: Brosur CCB Plus 61 985/DR/BRCH/10/22, arsip](https://www.prudential.co.id/export/sites/prudential-id/id/.galleries/pdf/05-brochure-ccb-plus-61-2017-september-medium.pdf)\n- [S10: Brosur CCB Plus Syariah 61 907/DR/BRCH/10/22, arsip](https://www.prudentialsyariah.co.id/export/sites/syariahcorp-id/id/.galleries/pdf/product/Brochure-PRUCrisis-Cover-Benefit-Plus-Syariah-61-221129.pdf)\n- [S11: Artikel resmi: pengenalan PRUTotal Critical Protection](https://www.prudential.co.id/id/knowledge-corner/pahami-cerita-asuransi/apa-itu-asuransi-kesehatan-beda-jenis-beda-pula-manfaat-perlindungannya/)\n- [S12: Artikel resmi: PRUTop Syariah dan kondisi major/minor](https://www.prudentialsyariah.co.id/id/wujudkan-keberkahan/article/keunggulan-asuransi-penyakit-kritis-syariah/)\n- [S13: Ringkasan rider PRULink Generasi Baru, arsip Maret 2019](https://www.prudential.co.id/export/sites/prudential-id/id/.galleries/pdf/product/prulink-generasi-baru-rider-psgbrider-200110.pdf)\n- [S14: Daftar kondisi CCB Plus 61, arsip](https://www.prudential.co.id/export/sites/prudential-id/id/.galleries/pdf/product/prucrisis-cover-benefit-plus-61-list-of-illness-brosur.pdf)\n- [S15: RIPLAY PRUWell Medical 2026; pengecualian PDF hlm. 5](https://www.prudential.co.id/content/dam/prudential-aem-lbu/plai/pdf/ps-pruwell-medical-v2.pdf)\n- [S16: Halaman PRUWell Medical Syariah](https://www.prudentialsyariah.co.id/id/products/asuransi-kesehatan/pruwell-medical-syariah/)\n- [S17: Tabel Non Medical Limit Februari 2021, arsip](https://www.prudential.co.id/export/sites/prudential-id/id/.galleries/images/agency-comms-flyer/Tabel-Non-Medical-Limit-2021.pdf)\n- [S18: Daftar panel Jabodetabek 2024, arsip; bukan tabel penentuan paket](https://www.prudentialsyariah.co.id/content/dam/prudential-aem-lbu/psla/files/List-Medical-Panel-Jabodetabek-240802.pdf)\n- [S19: Brosur PRUSehat unggahan 11/25](assets/materials/brosur-prusehat.pdf)\n- [S20: Brosur PRUWell Medical unggahan 08/25](assets/materials/brosur-pruwell-medical.pdf)\n- [S21: Halaman PRUWell Health Syariah](https://www.prudentialsyariah.co.id/id/products/asuransi-kesehatan/pruwell-health-syariah/)\n- [S22: Siaran pers pneumonia, 5 September 2023; bukan ketentuan polis](https://www.prudential.co.id/id/about-us/berita/siaran-pers/kasus-pneumonia-melonjak-prudential-indonesia-dukung-pemerintah-tekan-angka-kasus-pneumonia-lewat-vaksinasi/)\n- [S23: Kumpulan testimoni resmi; bukan ketentuan polis](https://www.prudential.co.id/id/knowledge-corner/pahami-cerita-asuransi/)\n- [S24: Brosur PRUJuvenile Crisis Cover Syariah, arsip 2022](https://www.prudentialsyariah.co.id/export/sites/syariahcorp-id/id/.galleries/pdf/product/Brochure-PRUJuvenile-Crisis-Cover-Syariah-221129.pdf)\n\n### Bagian yang masih memerlukan sumber tambahan\n\n- Tabel medical underwriting terkini per produk/plan/kanal dan komposisi resmi MED1/MED27.\n- Definisi kondisi kritis lengkap dari polis/rider yang benar-benar dimiliki calon nasabah; contoh dalam catatan ini belum mencakup seluruh kondisi.\n- Konfirmasi status penjualan rider historis dan ketentuan perubahan polis yang relevan.\n",
+  "attachment": null,
+  "research": true,
+  "sources": [],
+  "updated": "2026-11-16",
+  "origin": "PRU Library lama",
+  "word": "30 Hari"
+ },
+ {
+  "id": "pcb88",
+  "title": "PRUCritical Benefit 88 (PCB88)",
+  "category": "Produk Sakit Kritis",
+  "tags": [
+   "PCB88",
+   "sakit kritis",
+   "usia 88",
+   "angioplasti"
+  ],
+  "summary": "Asuransi sakit kritis konvensional: 100% UP untuk 1 dari 61 kondisi kritis tahap akhir, uang kembali 100% UP di usia 88 jika tidak klaim.",
+  "content": "# Manfaat utama\n- Kondisi kritis tahap akhir: 100% UP untuk 1 dari 61 kondisi kritis. Polis berakhir setelah klaim ini.\n- Meninggal dunia: 100% UP.\n- Meninggal karena kecelakaan sebelum usia 70: tambahan 200% UP.\n- Angioplasti: 10% UP, maks. Rp200 juta, sekali saja, tidak mengurangi UP. Hanya bisa diklaim sebelum klaim kondisi kritis.\n- Jatuh tempo usia 88: 100% UP jika masih hidup, tidak klaim kondisi kritis, dan polis aktif.\n# Ketentuan\nHal | Ketentuan\nUsia masuk | 1 sampai 60 tahun (ulang tahun berikutnya)\nMasa bayar | 5, 10, atau 15 tahun (15 tahun hanya sampai usia masuk 50)\nPerlindungan | Sampai usia 88\nJenis | Konvensional (premi)\n# Catatan untuk Studio\n- Harga otomatis dari tabel premi PCB88 (UP Rp1 miliar). UP lain dihitung proporsional, cek di PRUForce.",
+  "attachment": null,
+  "sources": [
+   {
+    "name": "Ringkasan Produk PRUCritical Benefit 88 (v2)",
+    "url": "https://www.prudential.co.id/content/dam/prudential-aem-lbu/plai/pdf/product-summary-prucritical-benefit-88-v2.pdf"
+   },
+   {
+    "name": "Brosur PRUCritical Benefit 88",
+    "url": "https://www.prudential.co.id/content/dam/prudential-aem-lbu/plai/pdf/Brochure-PRUCritical-Benefit-88-PCB88.pdf"
+   }
+  ],
+  "updated": "2026-11-19",
+  "origin": "new",
+  "word": "PCB88"
+ },
+ {
+  "id": "banding-prusehat-pruwell",
+  "title": "PRUSehat vs PRUWell Medical: perbandingan",
+  "category": "Produk Kesehatan",
+  "tags": [
+   "PRUSehat",
+   "PRUWell",
+   "perbandingan",
+   "Saver",
+   "Multiplier",
+   "tanggungan sendiri"
+  ],
+  "summary": "Beda limit, cara bayar, tanggungan sendiri, wilayah, keringanan premi, dan efek klaim (Multiplier PRUWell). Plus contoh premi.",
+  "content": "# Ringkasnya\nPRUSehat adalah proteksi rawat inap dasar dengan premi ringan: tiap manfaat punya batas sendiri dan selalu ada tanggungan sendiri. PRUWell Medical punya limit jauh lebih besar dan sebagian besar dibayar sesuai tagihan, tanpa tanggungan sendiri kecuali memilih Saver.\n# Perbandingan\nHal | PRUSehat | PRUWell Medical\nUsia masuk | 30 hari sampai 75 tahun (ulang tahun berikutnya) | 30 hari sampai 75 tahun (ulang tahun berikutnya)\nMasa perlindungan | 1 tahun, diperpanjang sampai usia 99 | 1 tahun, diperpanjang sampai usia 99\nWilayah | Asia kecuali Singapura, Jepang, Hong Kong | Bronze: Indonesia. Silver: Asia kecuali Singapura, Jepang, Hong Kong. Gold: Asia. Platinum: dunia kecuali AS. Diamond: dunia\nLimit tahunan | Sehat A Rp900 juta, Sehat B Rp1 miliar | Rp4 miliar (Bronze A) sampai Rp22,5 miliar (Diamond)\nCara bayar manfaat | Ada batas per manfaat (kamar, ICU, bedah, kanker, cuci darah) | Sebagian besar sesuai tagihan sampai limit tahunan\nKamar per hari | Rp600 ribu (A) / Rp900 ribu (B) | Sesuai plan, mis. Bronze A Rp600 ribu, Bronze B Rp1,2 juta\nTanggungan sendiri per rawat inap | Selalu ada: Rp1 juta / Rp2 juta di PRUPriority, Rp2,5 juta / Rp5 juta di RS lain | Tidak ada, kecuali pilih Saver (Rp4 juta sampai Rp20 juta, premi lebih murah)\nLimit Booster | Tidak ada | Opsional, tambahan Rp8 miliar sampai Rp50 miliar\nKeringanan premi tanpa klaim | 5%, 10%, lalu maks. 15% (PRUHemat) | 5%, 10%, maks. 15%. Dengan Saver: 10%, 15%, maks. 20%\nSetelah ada klaim | Keringanan mulai lagi dari awal | Keringanan mulai lagi dari awal, DAN ada Multiplier: klaim di RS non-PRUPriority membuat premi x2 (usia 58 ke bawah) atau x1,5 (usia lebih tua). Klaim di PRUPriority tetap x1\nKenaikan premi | Naik sesuai usia; bisa naik karena inflasi biaya kesehatan atau klaim portofolio | Sama, plus Multiplier di atas\nBersama BPJS | Bisa, lewat skema KAPJ (lihat catatan KAPJ) | Ringkasan produk tidak menyebut BPJS\nMasa tunggu | 30 hari; kanker 90 hari; 18 penyakit tertentu 12 bulan | 30 hari; kanker 90 hari; penyakit tertentu 12 bulan\n# Contoh premi bulanan (wanita 49 tahun, tabel Hive)\nPlan | Premi / bulan\nPRUSehat A | Rp639.000\nPRUSehat B | Rp856.000\nPRUWell Bronze A dengan Saver | Rp1.170.000\nPRUWell Bronze A | Rp1.524.000\nPRUWell Bronze B | Rp1.992.000\n# Biasanya cocok untuk\n- PRUSehat: budget terbatas, sudah punya BPJS, cukup dengan proteksi dasar, siap bayar tanggungan sendiri tiap rawat inap.\n- PRUWell Medical: ingin limit besar dan dibayar sesuai tagihan, ingin kamar lebih baik atau wilayah lebih luas, tidak mau ada biaya sendiri (tanpa Saver).\n# Hati-hati saat menjelaskan ke nasabah\n- Jangan bilang \"premi tidak naik setelah klaim\" untuk PRUWell: ada Multiplier jika klaim di RS non-PRUPriority. Sarankan berobat di PRUPriority Hospitals.\n- Kedua produk: Prudential tidak menjamin besarnya premi di masa depan.\n- Angka premi contoh dari tabel internal; cek ilustrasi PRUForce sebelum dikirim.",
+  "attachment": null,
+  "sources": [
+   {
+    "name": "Ringkasan Produk PRUWell Medical (v3)",
+    "url": "https://www.prudential.co.id/content/dam/prudential-aem-lbu/plai/pdf/ps-pruwell-medical-v3.pdf"
+   },
+   {
+    "name": "RIPLAY PRUSehat (Agustus 2026)",
+    "url": "https://www.prudential.co.id/content/dam/prudential-aem-lbu/plai/pdf/ps-riplay-padk37-prusehat-260821.pdf"
+   },
+   {
+    "name": "Brosur PRUSehat",
+    "url": "https://www.prudential.co.id/content/dam/prudential-aem-lbu/plai/pdf/Brochure-PRUSehat.pdf"
+   }
+  ],
+  "updated": "2026-11-19",
+  "origin": "new",
+  "word": "VS"
+ },
+ {
+  "id": "rs-makassar",
+  "title": "RS rekanan Makassar",
+  "category": "Rumah Sakit",
+  "tags": [
+   "rumah sakit",
+   "PRUPriority",
+   "cashless",
+   "Makassar"
+  ],
+  "summary": "26 RS PRUPriority di Kota Makassar per 16 Nov 2026: 11 cashless (6 tanpa persetujuan akhir, 5 dengan persetujuan akhir), 15 reimbursement.",
+  "content": "# Cashless, tanpa persetujuan akhir (6)\n- RS Hermina Makassar\n- RS JEC Orbita Makassar\n- RSOJ Pertamina Royal Biringkanaya\n- RS Primaya Hospital Hertasning\n- RS Primaya Hospital Makassar\n- RS Stella Maris Makassar\n# Cashless, dengan persetujuan akhir (5)\n- RSUP Dr. Tadjuddin Chalid\n- RSUP Dr. Wahidin Sudirohusodo\n- RS Mata Makassar\n- RSUP Makassar\n- RS Siloam Hospitals Makassar\n# Reimbursement (15)\n- RS Akademis Jaury Yusuf Putera\n- RS AL Jala Ammari Makassar\n- RSIA Catherine Booth\n- RS Ibnu Sina YBW-Umi\n- RS Kepolisian Bhayangkara\n- RS Khusus Daerah Dadi\n- RS Khusus Daerah Ibu dan Anak Pertiwi\n- RS Khusus Daerah Ibu dan Anak Siti Fatimah\n- RS Politeknik Ilmu Pelayaran (PIP) Makassar\n- RS Tk. II Pelamonia\n- RS Umum Daerah Daya Kota Makassar\n- RS Umum Daerah Haji Makassar\n- RS Umum Daerah Labuang Baji\n- RS Umum Daerah Sayang Rakyat\n- RS Universitas Hasanuddin\n# Arti kategori\n- Cashless, tanpa persetujuan akhir: rawat inap tanpa bayar di depan, dan pulang tanpa menunggu persetujuan akhir klaim dari Prudential.\n- Cashless, dengan persetujuan akhir: tetap cashless, tapi RS menunggu persetujuan akhir klaim sebelum pasien pulang, jadi proses pulang bisa lebih lama.\n- Reimbursement: bayar dulu, lalu ajukan penggantian biaya.\n# Sebelum berobat\n- Daftar ini adalah PRUPriority Hospitals per 16 November 2026 (diambil 19 November 2026). Daftar bisa berubah sewaktu-waktu, cek ulang di situs PRUMedical Network sebelum rawat inap.\n- RS di luar daftar tetap bisa dipakai lewat reimbursement sesuai ketentuan polis.\n- PRUWell: berobat di PRUPriority Hospitals (cashless maupun reimbursement) membuat Multiplier tetap 1, jadi premi tidak dinaikkan karena klaim.\n- Cashless tetap mengikuti persetujuan penjaminan. Biaya di luar manfaat polis tetap dibayar sendiri.",
+  "attachment": null,
+  "sources": [
+   {
+    "name": "PRUMedical Network: Daftar PRUPriority Hospitals Dalam Negeri",
+    "url": "https://pmn-beta.koidigi.com/layanan"
+   },
+   {
+    "name": "PRUMedical Network (situs Prudential)",
+    "url": "https://www.prudential.co.id/id/claims-and-services/pru-medical-network/layanan/"
+   }
+  ],
+  "updated": "2026-11-19",
+  "origin": "new",
+  "word": "Makassar"
+ },
+ {
+  "id": "rs-medan",
+  "title": "RS rekanan Medan",
+  "category": "Rumah Sakit",
+  "tags": [
+   "rumah sakit",
+   "PRUPriority",
+   "cashless",
+   "Medan"
+  ],
+  "summary": "24 RS PRUPriority di Kota Medan per 16 Nov 2026: 14 cashless (12 tanpa persetujuan akhir, 2 dengan persetujuan akhir), 10 reimbursement.",
+  "content": "# Cashless, tanpa persetujuan akhir (12)\n- RS Bunda Thamrin Medan\n- RS Columbia Asia Aksara\n- RS Columbia Asia Medan (D/H Gleni Medan)\n- RS Hermina Medan\n- RS Khusus Bedah Setia Budi\n- RS Martha Friska Multatuli\n- RSU Mitra Sejati\n- RS Murni Teguh Memorial Hospital\n- RS Regina Maris\n- RS Royal Prima Marelan\n- RS Santa Elisabeth Medan\n- Klinik Mata Vision Max\n# Cashless, dengan persetujuan akhir (2)\n- RSUP H. Adam Malik\n- RS Siloam Hospitals Dhirga Surya\n# Reimbursement (10)\n- RS Advent Medan\n- RS AL Dr. Komang Makes Belawan\n- RS Bhayangkara Tingkat II\n- RSAU Dr. Abdul Malik\n- RS Khusus Mata Provinsi Sumatera Utara\n- RS Khusus Paru Sumatera Utara\n- RS Tk. II Putri Hijau Medan\n- RS Umum Daerah Dr. Pirngadi\n- RS Umum Daerah H. Bachtiar Djafar\n- RS Umum Universitas Sumatera Utara\n# Arti kategori\n- Cashless, tanpa persetujuan akhir: rawat inap tanpa bayar di depan, dan pulang tanpa menunggu persetujuan akhir klaim dari Prudential.\n- Cashless, dengan persetujuan akhir: tetap cashless, tapi RS menunggu persetujuan akhir klaim sebelum pasien pulang, jadi proses pulang bisa lebih lama.\n- Reimbursement: bayar dulu, lalu ajukan penggantian biaya.\n# Sebelum berobat\n- Daftar ini adalah PRUPriority Hospitals per 16 November 2026 (diambil 19 November 2026). Daftar bisa berubah sewaktu-waktu, cek ulang di situs PRUMedical Network sebelum rawat inap.\n- RS di luar daftar tetap bisa dipakai lewat reimbursement sesuai ketentuan polis.\n- PRUWell: berobat di PRUPriority Hospitals (cashless maupun reimbursement) membuat Multiplier tetap 1, jadi premi tidak dinaikkan karena klaim.\n- Cashless tetap mengikuti persetujuan penjaminan. Biaya di luar manfaat polis tetap dibayar sendiri.",
+  "attachment": null,
+  "sources": [
+   {
+    "name": "PRUMedical Network: Daftar PRUPriority Hospitals Dalam Negeri",
+    "url": "https://pmn-beta.koidigi.com/layanan"
+   },
+   {
+    "name": "PRUMedical Network (situs Prudential)",
+    "url": "https://www.prudential.co.id/id/claims-and-services/pru-medical-network/layanan/"
+   }
+  ],
+  "updated": "2026-11-19",
+  "origin": "new",
+  "word": "Medan"
+ },
+ {
+  "id": "rs-pontianak",
+  "title": "RS rekanan Pontianak & Kalimantan Barat",
+  "category": "Rumah Sakit",
+  "tags": [
+   "rumah sakit",
+   "PRUPriority",
+   "cashless",
+   "Pontianak"
+  ],
+  "summary": "42 RS PRUPriority di Provinsi Kalimantan Barat (termasuk Kota Pontianak, Kubu Raya, dan Mempawah) per 16 Nov 2026: 5 cashless (4 tanpa persetujuan akhir, 1 dengan persetujuan akhir), 37 reimbursement.",
+  "content": "# Cashless, tanpa persetujuan akhir (4)\nRumah sakit | Lokasi\nRS Citra Husada Nanga Pinoh | Kab. Melawi\nRS Harapan Bersama | Kota Singkawang\nRS Mitra Medika Pontianak | Kota Pontianak\nRSU Sentra Medika Sanggau | Kab. Sanggau\n# Cashless, dengan persetujuan akhir (1)\nRumah sakit | Lokasi\nRS Santo Antonius Pontianak | Kota Pontianak\n# Reimbursement (37)\nRumah sakit | Lokasi\nRS Angkatan Udara dr. Mohammad Sutomo | Kab. Kubu Raya\nRS Anugerah Bunda Khatulistiwa | Kota Pontianak\nRS Anugrah Bunda Jaya | Kab. Sintang\nRSIA Anugrah | Kab. Kubu Raya\nRS Bhayangkara Pontianak | Kota Pontianak\nRS Fatima Ketapang | Kab. Ketapang\nRS Kasih Bunda Jaya | Kab. Melawi\nRS Pratama Kabupaten Landak | Kab. Landak\nRS Pratama Tamongokng Naga Lantai | Kab. Sekadau\nRS Santo Vincentius | Kota Singkawang\nRS Tk. II Kartika Husada Kes.Dam XII Tanjungpura | Kab. Kubu Raya\nRS Tk. IV 12.07.01 Singkawang | Kota Singkawang\nRS Tk. IV 12.07.02 Sintang | Kab. Sintang\nRS Umum Daerah Ade Muhammad Djoen Sintang | Kab. Sintang\nRS Umum Daerah Badau | Kab. Kapuas Hulu\nRS Umum Daerah Belimbing | Kab. Melawi\nRS Umum Daerah Dr. Abdul Aziz Singkawang | Kota Singkawang\nRS Umum Daerah dr. Achmad Diponegoro Putussibau | Kab. Kapuas Hulu\nRS Umum Daerah Dr. Agoesdjam Ketapang | Kab. Ketapang\nRS Umum Daerah Dr. Rubini Mempawah | Kab. Mempawah\nRS Umum Daerah Dr. Soedarso Pontianak | Kota Pontianak\nRS Umum Daerah Drs. Jacobus Luna, M.Si Kabupaten Bengkayang | Kab. Bengkayang\nRS Umum Daerah Kabupaten Kubu Raya | Kab. Kubu Raya\nRS Umum Daerah Kabupaten Landak | Kab. Landak\nRS Umum Daerah Kabupaten Melawi | Kab. Melawi\nRS Umum Daerah M. Th. Djaman Sanggau | Kab. Sanggau\nRS Umum Daerah Pemangkat | Kab. Sambas\nRS Umum Daerah Pontianak Utara | Kota Pontianak\nRS Umum Daerah Sambas | Kab. Sambas\nRS Umum Daerah Sekadau | Kab. Sekadau\nRS Umum Daerah Semitau | Kab. Kapuas Hulu\nRS Umum Daerah Serawai | Kab. Sintang\nRS Umum Daerah Sultan Muhammad Jamaludin I | Kab. Kayong Utara\nRS Umum Daerah Sultan Syarif Mohammad Alkadrie | Kota Pontianak\nRS Umum Daerah Teluk Keramat | Kab. Sambas\nRS Umum Daerah Temenggung Gergaji | Kab. Sanggau\nRS Universitas Tanjungpura | Kota Pontianak\n# Arti kategori\n- Cashless, tanpa persetujuan akhir: rawat inap tanpa bayar di depan, dan pulang tanpa menunggu persetujuan akhir klaim dari Prudential.\n- Cashless, dengan persetujuan akhir: tetap cashless, tapi RS menunggu persetujuan akhir klaim sebelum pasien pulang, jadi proses pulang bisa lebih lama.\n- Reimbursement: bayar dulu, lalu ajukan penggantian biaya.\n# Sebelum berobat\n- Daftar ini adalah PRUPriority Hospitals per 16 November 2026 (diambil 19 November 2026). Daftar bisa berubah sewaktu-waktu, cek ulang di situs PRUMedical Network sebelum rawat inap.\n- RS di luar daftar tetap bisa dipakai lewat reimbursement sesuai ketentuan polis.\n- PRUWell: berobat di PRUPriority Hospitals (cashless maupun reimbursement) membuat Multiplier tetap 1, jadi premi tidak dinaikkan karena klaim.\n- Cashless tetap mengikuti persetujuan penjaminan. Biaya di luar manfaat polis tetap dibayar sendiri.",
+  "attachment": null,
+  "sources": [
+   {
+    "name": "PRUMedical Network: Daftar PRUPriority Hospitals Dalam Negeri",
+    "url": "https://pmn-beta.koidigi.com/layanan"
+   },
+   {
+    "name": "PRUMedical Network (situs Prudential)",
+    "url": "https://www.prudential.co.id/id/claims-and-services/pru-medical-network/layanan/"
+   }
+  ],
+  "updated": "2026-11-19",
+  "origin": "new",
+  "word": "Pontianak"
+ },
+ {
+  "id": "rs-aceh",
+  "title": "RS rekanan Aceh (seluruh provinsi)",
+  "category": "Rumah Sakit",
+  "tags": [
+   "rumah sakit",
+   "PRUPriority",
+   "cashless",
+   "Aceh"
+  ],
+  "summary": "44 RS PRUPriority di Provinsi Aceh per 16 Nov 2026: 3 cashless (2 tanpa persetujuan akhir, 1 dengan persetujuan akhir), 41 reimbursement.",
+  "content": "# Cashless, tanpa persetujuan akhir (2)\nRumah sakit | Lokasi\nRS Hermina Aceh | Kab. Aceh Besar\nRS Pertamina Lapangan Ep Rantau | Kab. Aceh Tamiang\n# Cashless, dengan persetujuan akhir (1)\nRumah sakit | Lokasi\nRS Harapan Bunda Aceh | Kota Banda Aceh\n# Reimbursement (41)\nRumah sakit | Lokasi\nRSIA Abby Lhokseumawe | Kota Lhokseumawe\nRS AL Sabang | Kota Sabang\nRS Bhayangkara Banda Aceh | Kota Banda Aceh\nRS Cahaya Sehat | Kab. Aceh Selatan\nRSIA Cempaka Azzahra | Kota Banda Aceh\nRS Cempaka Lima | Kota Banda Aceh\nRS Ibu dan Anak Pemerintah Aceh | Kota Banda Aceh\nRS Jeumpa Hospital | Kab. Bireuen\nRS Pendidikan Universitas Syiah Kuala | Kota Banda Aceh\nRS Tanoh Gayo | Kab. Gayo Lues\nRS Tk. II Iskandar Muda Banda Aceh | Kota Banda Aceh\nRS Tk. III IM 07.01 Lhokseumawe Kesdam IM | Kota Lhokseumawe\nRS Tk. IV IM 07.02 | Kab. Aceh Barat\nRS Umum Cut Meutia Kab. Aceh Utara | Kota Lhokseumawe\nRS Umum Cut Meutia | Kota Langsa\nRS Umum Daerah Aceh Singkil | Kab. Aceh Singkil\nRS Umum Daerah Cut Nyak Dhien | Kab. Aceh Barat\nRS Umum Daerah Datu Beru Takengon | Kab. Aceh Tengah\nRS Umum Daerah Dr. Fauziah Bireun | Kab. Bireuen\nRS Umum Daerah Dr. H. Yulidin Away | Kab. Aceh Selatan\nRS Umum Daerah dr. Muchtar Hasbi | Kab. Aceh Utara\nRS Umum Daerah Dr. Zainoel Abidin | Kota Banda Aceh\nRS Umum Daerah dr. Zubir Mahmud | Kab. Aceh Timur\nRS Umum Daerah H. Sahudin Kutacane | Kab. Aceh Tenggara\nRS Umum Daerah Kab. Aceh Besar | Kabupaten Aceh Besar\nRS Umum Daerah Kota Subulussalam | Kota Subulussalam\nRS Umum Daerah Langsa | Kota Langsa\nRS Umum Daerah Meuraxa | Kota Banda Aceh\nRS Umum Daerah Muda Sedia Kab. Aceh Tamiang | Kabupaten Aceh Tamiang\nRS Umum Daerah Muyang Kute Redelong Bener Meriah | Kab. Bener Meriah\nRS Umum Daerah Pidie Jaya | Kab. Pidie Jaya\nRS Umum Daerah Sabang | Kota Sabang\nRS Umum Daerah Simeulue | Kab. Simeulue\nRS Umum Daerah Sultan Abdul Aziz Syah Peureulak | Kab. Aceh Timur\nRS Umum Daerah Sultan Iskandar Muda Nagan Raya | Kab. Nagan Raya\nRS Umum Daerah Teuku Umar Kab. Aceh Jaya | Kabupaten Aceh Jaya\nRS Umum Daerah Teungku Peukan | Kab. Aceh Barat Daya\nRS Umum Daerah TGK Chik Ditiro Sigli | Kab. Pidie\nRS Umum Daerah TGK. Abdullah Syafii Beureuneun | Kab. Pidie\nRS Umum Daerah Type D Pratama T. Cut Ali | Kab. Aceh Selatan\nRS Umum Muhammad Ali Kasim | Kab. Gayo Lues\n# Arti kategori\n- Cashless, tanpa persetujuan akhir: rawat inap tanpa bayar di depan, dan pulang tanpa menunggu persetujuan akhir klaim dari Prudential.\n- Cashless, dengan persetujuan akhir: tetap cashless, tapi RS menunggu persetujuan akhir klaim sebelum pasien pulang, jadi proses pulang bisa lebih lama.\n- Reimbursement: bayar dulu, lalu ajukan penggantian biaya.\n# Sebelum berobat\n- Daftar ini adalah PRUPriority Hospitals per 16 November 2026 (diambil 19 November 2026). Daftar bisa berubah sewaktu-waktu, cek ulang di situs PRUMedical Network sebelum rawat inap.\n- RS di luar daftar tetap bisa dipakai lewat reimbursement sesuai ketentuan polis.\n- PRUWell: berobat di PRUPriority Hospitals (cashless maupun reimbursement) membuat Multiplier tetap 1, jadi premi tidak dinaikkan karena klaim.\n- Cashless tetap mengikuti persetujuan penjaminan. Biaya di luar manfaat polis tetap dibayar sendiri.",
+  "attachment": null,
+  "sources": [
+   {
+    "name": "PRUMedical Network: Daftar PRUPriority Hospitals Dalam Negeri",
+    "url": "https://pmn-beta.koidigi.com/layanan"
+   },
+   {
+    "name": "PRUMedical Network (situs Prudential)",
+    "url": "https://www.prudential.co.id/id/claims-and-services/pru-medical-network/layanan/"
+   }
+  ],
+  "updated": "2026-11-19",
+  "origin": "new",
+  "word": "Aceh"
+ },
+ {
+  "id": "rs-surabaya",
+  "title": "RS rekanan Surabaya",
+  "category": "Rumah Sakit",
+  "tags": [
+   "rumah sakit",
+   "PRUPriority",
+   "cashless",
+   "Surabaya"
+  ],
+  "summary": "35 RS PRUPriority di Kota Surabaya per 16 Nov 2026: 16 cashless (13 tanpa persetujuan akhir, 3 dengan persetujuan akhir), 19 reimbursement.",
+  "content": "# Cashless, tanpa persetujuan akhir (13)\n- RS Adi Husada Undaan Wetan\n- RS Bhakti Rahayu Surabaya\n- RS Ciputra Hospital Surabaya\n- RS Husada Utama\n- Klinik Utama Rawat Jalan JEC Java Surabaya\n- RS Mitra Keluarga Kenjeran\n- RS Mitra Keluarga Surabaya\n- RS National Hospital\n- RS Onkologi Surabaya\n- RS PHC Surabaya\n- RS Premier Surabaya\n- RS Royal Surabaya\n- RS Ubaya\n# Cashless, dengan persetujuan akhir (3)\n- RS Katolik St. Vincentius A Paulo Surabaya\n- RS Siloam Hospitals Surabaya\n- RSUP Surabaya\n# Reimbursement (19)\n- RS Adi Husada Kapasari\n- RS Bhayangkara TK II HS. Samsoeri Mertojoso\n- RS Ibu dan Anak Bantuan 05.08.05 Surabaya\n- RS Islam Jemursari\n- RS Marinir Ewa Pangalila Gunungsari\n- RS Mata Masyarakat Jawa Timur\n- RS Mayapada Hospital Surabaya\n- RS PAL dr. Ramelan\n- RS Soemitro Lanud Moeljono Surabaya\n- RS TNI AL Dr. Oepomo\n- RS Umum Daerah Bhakti Dharma Husada\n- RS Umum Daerah dr. Mohamad Soewandhie\n- RS Umum Daerah Dr. Soetomo\n- RS Umum Daerah Eka Candrarini\n- RS Umum Daerah Haji Provinsi Jawa Timur\n- RS Umum Daerah Husada Prima\n- RS Umum Tk. III Brawijaya\n- RS Universitas Airlangga\n- RS Wiyung Sejahtera\n# Arti kategori\n- Cashless, tanpa persetujuan akhir: rawat inap tanpa bayar di depan, dan pulang tanpa menunggu persetujuan akhir klaim dari Prudential.\n- Cashless, dengan persetujuan akhir: tetap cashless, tapi RS menunggu persetujuan akhir klaim sebelum pasien pulang, jadi proses pulang bisa lebih lama.\n- Reimbursement: bayar dulu, lalu ajukan penggantian biaya.\n# Sebelum berobat\n- Daftar ini adalah PRUPriority Hospitals per 16 November 2026 (diambil 19 November 2026). Daftar bisa berubah sewaktu-waktu, cek ulang di situs PRUMedical Network sebelum rawat inap.\n- RS di luar daftar tetap bisa dipakai lewat reimbursement sesuai ketentuan polis.\n- PRUWell: berobat di PRUPriority Hospitals (cashless maupun reimbursement) membuat Multiplier tetap 1, jadi premi tidak dinaikkan karena klaim.\n- Cashless tetap mengikuti persetujuan penjaminan. Biaya di luar manfaat polis tetap dibayar sendiri.",
+  "attachment": null,
+  "sources": [
+   {
+    "name": "PRUMedical Network: Daftar PRUPriority Hospitals Dalam Negeri",
+    "url": "https://pmn-beta.koidigi.com/layanan"
+   },
+   {
+    "name": "PRUMedical Network (situs Prudential)",
+    "url": "https://www.prudential.co.id/id/claims-and-services/pru-medical-network/layanan/"
+   }
+  ],
+  "updated": "2026-11-19",
+  "origin": "new",
+  "word": "Surabaya"
+ },
+ {
+  "id": "rs-bekasi",
+  "title": "RS rekanan Bekasi (kota & kabupaten)",
+  "category": "Rumah Sakit",
+  "tags": [
+   "rumah sakit",
+   "PRUPriority",
+   "cashless",
+   "Bekasi"
+  ],
+  "summary": "42 RS PRUPriority di Kota dan Kabupaten Bekasi per 16 Nov 2026: 32 cashless (27 tanpa persetujuan akhir, 5 dengan persetujuan akhir), 10 reimbursement.",
+  "content": "# Cashless, tanpa persetujuan akhir (27)\nRumah sakit | Lokasi\nRS Ananda Babelan | Kota Bekasi\nRS EMC Cikarang | Kota Bekasi\nRS EMC Pekayon | Kota Bekasi\nRS Hermina Bekasi | Kota Bekasi\nRS Mitra Keluarga Bekasi Barat | Kota Bekasi\nRS Mitra Keluarga Bekasi Timur | Kota Bekasi\nRS Mitra Keluarga Cibubur | Kota Bekasi\nRS Mitra Keluarga Pratama Jatiasih | Kota Bekasi\nRS Permata Bekasi | Kota Bekasi\nRS Permata Cibubur | Kota Bekasi\nRS Primaya Hospital Bekasi Barat | Kota Bekasi\nRS Primaya Hospital Bekasi Timur | Kota Bekasi\nRS Primaya Hospital Bekasi Utara | Kota Bekasi\nRS Taman Harapan Baru | Kota Bekasi\nRS Altius Hospitals | Kab. Bekasi\nRS Amanda Cikarang Selatan | Kab. Bekasi\nRS Amanda Cikarang Utara | Kab. Bekasi\nRS Ananda | Kab. Bekasi\nRS Eka Hospital Bekasi | Kab. Bekasi\nRS EMC Cibitung | Kab. Bekasi\nRS Hermina Galaxy | Kab. Bekasi\nRS Hermina Grand Wisata | Kab. Bekasi\nRS Hermina Metland Cibitung | Kab. Bekasi\nRS Mitra Keluarga Cikarang | Kab. Bekasi\nRS Mitra Keluarga Delta Mas | Kab. Bekasi\nRS Mitra Keluarga Grand Wisata | Kab. Bekasi\nRS Mitra Plumbon Cibitung | Kab. Bekasi\n# Cashless, dengan persetujuan akhir (5)\nRumah sakit | Lokasi\nRSUD dr. Chasbullah Abdulmadjid Kota Bekasi | Kota Bekasi\nRS Siloam Hospitals Bekasi Sepanjang Jaya (Ex Hosana Medica Siloam) | Kota Bekasi\nRS Siloam Hospitals Bekasi Timur | Kota Bekasi\nRS Siloam Hospitals Sentosa Bekasi | Kota Bekasi\nRS Siloam Hospitals Lippo Cikarang | Kab. Bekasi\n# Reimbursement (10)\nRumah sakit | Lokasi\nRS Anna Medika | Kota Bekasi\nRS Anna | Kota Bekasi\nRS Citra Harapan | Kota Bekasi\nRS Kartika Husada Jatiasih | Kota Bekasi\nRS Annisa Cikarang | Kab. Bekasi\nRS Bunda Mulia (Metro Group) | Kab. Bekasi\nRS Hosana Medica Lippo | Kab. Bekasi\nRS Kartika Husada Setu | Kab. Bekasi\nRS Kartika Husada Tambun | Kab. Bekasi\nRS Metro Hospitals Cikarang | Kab. Bekasi\n# Arti kategori\n- Cashless, tanpa persetujuan akhir: rawat inap tanpa bayar di depan, dan pulang tanpa menunggu persetujuan akhir klaim dari Prudential.\n- Cashless, dengan persetujuan akhir: tetap cashless, tapi RS menunggu persetujuan akhir klaim sebelum pasien pulang, jadi proses pulang bisa lebih lama.\n- Reimbursement: bayar dulu, lalu ajukan penggantian biaya.\n# Sebelum berobat\n- Daftar ini adalah PRUPriority Hospitals per 16 November 2026 (diambil 19 November 2026). Daftar bisa berubah sewaktu-waktu, cek ulang di situs PRUMedical Network sebelum rawat inap.\n- RS di luar daftar tetap bisa dipakai lewat reimbursement sesuai ketentuan polis.\n- PRUWell: berobat di PRUPriority Hospitals (cashless maupun reimbursement) membuat Multiplier tetap 1, jadi premi tidak dinaikkan karena klaim.\n- Cashless tetap mengikuti persetujuan penjaminan. Biaya di luar manfaat polis tetap dibayar sendiri.",
+  "attachment": null,
+  "sources": [
+   {
+    "name": "PRUMedical Network: Daftar PRUPriority Hospitals Dalam Negeri",
+    "url": "https://pmn-beta.koidigi.com/layanan"
+   },
+   {
+    "name": "PRUMedical Network (situs Prudential)",
+    "url": "https://www.prudential.co.id/id/claims-and-services/pru-medical-network/layanan/"
+   }
+  ],
+  "updated": "2026-11-19",
+  "origin": "new",
+  "word": "Bekasi"
+ },
+ {
+  "id": "rs-bogor",
+  "title": "RS rekanan Bogor (kota & kabupaten)",
+  "category": "Rumah Sakit",
+  "tags": [
+   "rumah sakit",
+   "PRUPriority",
+   "cashless",
+   "Bogor"
+  ],
+  "summary": "21 RS PRUPriority di Kota dan Kabupaten Bogor per 16 Nov 2026: 14 cashless (11 tanpa persetujuan akhir, 3 dengan persetujuan akhir), 7 reimbursement.",
+  "content": "# Cashless, tanpa persetujuan akhir (11)\nRumah sakit | Lokasi\nRS Azra | Kota Bogor\nRS Bogor Senior Hospital | Kota Bogor\nRS Eka Hospital Cibubur | Kota Bogor\nRS Hermina Bogor | Kota Bogor\nRS Mayapada Hospital Bogor | Kota Bogor\nRS Bina Husada | Kab. Bogor\nRS EMC Sentul (D/H Pertamedika Sentul City) | Kab. Bogor\nRS Hermina Ciawi | Kab. Bogor\nRS Hermina Mekarsari | Kab. Bogor\nRS Permata Jonggol | Kab. Bogor\nRS Sentra Medika Cibinong | Kab. Bogor\n# Cashless, dengan persetujuan akhir (3)\nRumah sakit | Lokasi\nRS Siloam Hospitals Bogor | Kota Bogor\nRSUD Cibinong | Kab. Bogor\nRS Paru Dr. M. Goenawan Partowidigdo | Kab. Bogor\n# Reimbursement (7)\nRumah sakit | Lokasi\nRS Umum Bhayangkara Tk. IV Bogor | Kota Bogor\nRS Umum Daerah Kota Bogor | Kota Bogor\nRS Umum Salak | Kota Bogor\nRSAU Dr. M. Hassan Toto | Kab. Bogor\nRS Umum Daerah Ciawi | Kab. Bogor\nRS Umum Daerah Cileungsi | Kab. Bogor\nRS Umum Daerah Leuwiliang | Kab. Bogor\n# Arti kategori\n- Cashless, tanpa persetujuan akhir: rawat inap tanpa bayar di depan, dan pulang tanpa menunggu persetujuan akhir klaim dari Prudential.\n- Cashless, dengan persetujuan akhir: tetap cashless, tapi RS menunggu persetujuan akhir klaim sebelum pasien pulang, jadi proses pulang bisa lebih lama.\n- Reimbursement: bayar dulu, lalu ajukan penggantian biaya.\n# Sebelum berobat\n- Daftar ini adalah PRUPriority Hospitals per 16 November 2026 (diambil 19 November 2026). Daftar bisa berubah sewaktu-waktu, cek ulang di situs PRUMedical Network sebelum rawat inap.\n- RS di luar daftar tetap bisa dipakai lewat reimbursement sesuai ketentuan polis.\n- PRUWell: berobat di PRUPriority Hospitals (cashless maupun reimbursement) membuat Multiplier tetap 1, jadi premi tidak dinaikkan karena klaim.\n- Cashless tetap mengikuti persetujuan penjaminan. Biaya di luar manfaat polis tetap dibayar sendiri.",
+  "attachment": null,
+  "sources": [
+   {
+    "name": "PRUMedical Network: Daftar PRUPriority Hospitals Dalam Negeri",
+    "url": "https://pmn-beta.koidigi.com/layanan"
+   },
+   {
+    "name": "PRUMedical Network (situs Prudential)",
+    "url": "https://www.prudential.co.id/id/claims-and-services/pru-medical-network/layanan/"
+   }
+  ],
+  "updated": "2026-11-19",
+  "origin": "new",
+  "word": "Bogor"
+ },
+ {
+  "id": "rs-lampung",
+  "title": "RS rekanan Lampung (seluruh provinsi)",
+  "category": "Rumah Sakit",
+  "tags": [
+   "rumah sakit",
+   "PRUPriority",
+   "cashless",
+   "Lampung"
+  ],
+  "summary": "7 RS PRUPriority di Provinsi Lampung per 16 Nov 2026: 5 cashless (2 tanpa persetujuan akhir, 3 dengan persetujuan akhir), 2 reimbursement.",
+  "content": "# Cashless, tanpa persetujuan akhir (2)\nRumah sakit | Lokasi\nRS Hermina Lampung | Kota Bandar Lampung\nRS Mitra Husada | Kab. Pringsewu\n# Cashless, dengan persetujuan akhir (3)\nRumah sakit | Lokasi\nRS Advent Bandar Lampung | Kota Bandar Lampung\nRSUD Dr. H. Abdul Moeloek | Kota Bandar Lampung\nRS Immanuel Way Halim Bandar Lampung | Kota Bandar Lampung\n# Reimbursement (2)\nRumah sakit | Lokasi\nRS Bumi Waras | Kota Bandar Lampung\nRS Urip Sumoharjo | Kota Bandar Lampung\n# Arti kategori\n- Cashless, tanpa persetujuan akhir: rawat inap tanpa bayar di depan, dan pulang tanpa menunggu persetujuan akhir klaim dari Prudential.\n- Cashless, dengan persetujuan akhir: tetap cashless, tapi RS menunggu persetujuan akhir klaim sebelum pasien pulang, jadi proses pulang bisa lebih lama.\n- Reimbursement: bayar dulu, lalu ajukan penggantian biaya.\n# Sebelum berobat\n- Daftar ini adalah PRUPriority Hospitals per 16 November 2026 (diambil 19 November 2026). Daftar bisa berubah sewaktu-waktu, cek ulang di situs PRUMedical Network sebelum rawat inap.\n- RS di luar daftar tetap bisa dipakai lewat reimbursement sesuai ketentuan polis.\n- PRUWell: berobat di PRUPriority Hospitals (cashless maupun reimbursement) membuat Multiplier tetap 1, jadi premi tidak dinaikkan karena klaim.\n- Cashless tetap mengikuti persetujuan penjaminan. Biaya di luar manfaat polis tetap dibayar sendiri.",
+  "attachment": null,
+  "sources": [
+   {
+    "name": "PRUMedical Network: Daftar PRUPriority Hospitals Dalam Negeri",
+    "url": "https://pmn-beta.koidigi.com/layanan"
+   },
+   {
+    "name": "PRUMedical Network (situs Prudential)",
+    "url": "https://www.prudential.co.id/id/claims-and-services/pru-medical-network/layanan/"
+   }
+  ],
+  "updated": "2026-11-19",
+  "origin": "new",
+  "word": "Lampung"
+ },
+ {
+  "id": "rs-papua",
+  "title": "RS rekanan Papua (6 provinsi)",
+  "category": "Rumah Sakit",
+  "tags": [
+   "rumah sakit",
+   "PRUPriority",
+   "cashless",
+   "Papua"
+  ],
+  "summary": "68 RS PRUPriority di 6 provinsi Papua per 16 Nov 2026: 4 cashless (2 tanpa persetujuan akhir, 2 dengan persetujuan akhir), 64 reimbursement.",
+  "content": "# Cashless, tanpa persetujuan akhir (2)\nRumah sakit | Lokasi\nRS Provita | Kota Jayapura, Papua\nRS Pertamina Sorong | Kota Sorong, Papua Barat Daya\n# Cashless, dengan persetujuan akhir (2)\nRumah sakit | Lokasi\nRS Dian Harapan | Kota Jayapura, Papua\nRS Maleo | Kota Sorong, Papua Barat\n# Reimbursement (64)\nRumah sakit | Lokasi\nRS Angkatan Laut dr. R Gandhi AT | Kab. Biak Numfor, Papua\nRS Bhayangkara Jayapura | Kota Jayapura, Papua\nRS Hendrik Fintay Kabupaten Sarmi | Kab. Sarmi, Papua\nRS TNI Angkatan Darat Marthen Indey Jayapura | Kota Jayapura, Papua\nRS TNI Angkatan Laut dr. Soedibjo Sardadi | Kota Jayapura, Papua\nRS Umum Abepura | Kota Jayapura, Papua\nRS Umum Biak | Kab. Biak Numfor, Papua\nRS Umum Daerah Kawera | Kab. Mamberamo Raya, Papua\nRS Umum Daerah Kwaingga Kabupaten Keerom | Kab. Keerom, Papua\nRS Umum Daerah Ramela Muara Tami | Kota Jayapura, Papua\nRS Umum Daerah Rumah Rodo Fabo | Kab. Waropen, Papua\nRS Umum Daerah Serui | Kab. Kepulauan Yapen, Papua\nRS Umum Daerah Supiori | Kab. Supiori, Papua\nRS Umum Daerah Yowari Sentani | Kab. Jayapura, Papua\nRS Umum Jayapura | Kota Jayapura, Papua\nRS Bhayangkara Lodewijk Mandatjan | Kab. Manokwari, Papua Barat\nRSAL DR. Azhar Zahir Manokwari | Kab. Manokwari, Papua Barat\nRS Pratama Warmare | Kab. Manokwari, Papua Barat\nRS Pratama Yosmar | Kab. Pegunungan Arfak, Papua Barat\nRS Tk.IV 18.07.02 J. A. Dimara | Kab. Manokwari, Papua Barat\nRS Umum Daerah Dr. Alberth H. Torey | Kab. Teluk Wondama, Papua Barat\nRS Umum Daerah Fakfak | Kab. Fakfak, Papua Barat\nRS Umum Daerah Kaimana | Kab. Kaimana, Papua Barat\nRS Umum Daerah Manokwari | Kab. Manokwari, Papua Barat\nRS Umum Daerah Teluk Bintuni | Kab. Teluk Bintuni, Papua Barat\nRS Umum Elia Waran | Kab. Manokwari Selatan, Papua Barat\nRS Angkatan Laut dr. R. Oetojo | Kota Sorong, Papua Barat Daya\nRS Mutiara Sorong | Kota Sorong, Papua Barat Daya\nRS Tk. IV dr. Aryoko | Kota Sorong, Papua Barat Daya\nRS Umum Daerah Kabupaten Sorong | Kab. Sorong, Papua Barat Daya\nRS Umum Daerah Raja Ampat | Kab. Raja Ampat, Papua Barat Daya\nRS Umum Daerah Scholoo Keyen | Kab. Sorong Selatan, Papua Barat Daya\nRS Umum Daerah Sele Be Solu | Kota Sorong, Papua Barat Daya\nRS Umum Kelas D Pratama Kab. Tambrauw | Kab. Tambrauw, Papua Barat Daya\nRS Umum Pratama Type D Kab. Maybrat | Kab. Maybrat, Papua Barat Daya\nRS Pratama Elvrida Sara | Kab. Nduga, Papua Pegunungan\nRS Umum Daerah Dekai | Kab. Yahukimo, Papua Pegunungan\nRS Umum Daerah Er Dabi | Kab. Yalimo, Papua Pegunungan\nRS Umum Daerah Karubaga | Kab. Tolikara, Papua Pegunungan\nRS Umum Daerah Lukas Enembe Kab. Memberamo Tengah | Kab. Mamberamo Tengah, Papua Pegunungan\nRS Umum Daerah Oksibil | Kab. Pegunungan Bintang, Papua Pegunungan\nRS Umum Daerah Tiom | Kab. Lanny Jaya, Papua Pegunungan\nRS Umum Wamena | Kab. Jayawijaya, Papua Pegunungan\nRS Bergerak Kab. Boven Digoel | Kab. Boven Digoel, Papua Selatan\nRS Bunda Pengharapan | Kab. Merauke, Papua Selatan\nRS Tk. IV 17.07.01 Jenderal LB Moerdani | Kab. Merauke, Papua Selatan\nRS TNI Angkatan Laut Merauke | Kab. Merauke, Papua Selatan\nRS Umum Daerah Boven Digoel | Kab. Boven Digoel, Papua Selatan\nRS Umum Daerah Kabupaten Mappi | Kab. Mappi, Papua Selatan\nRS Umum Daerah Perpetua J. Safanpo | Kab. Asmat, Papua Selatan\nRS Umum Merauke | Kab. Merauke, Papua Selatan\nRS Bhayangkara Dhira Brata Cartenz | Kab. Mimika, Papua Tengah\nRS Kasih Herlina Timika | Kab. Mimika, Papua Tengah\nRS Mitra Masyarakat | Kab. Mimika, Papua Tengah\nRS TNI AD Tk. IV Timika | Kab. Mimika, Papua Tengah\nRS Umum Daerah Ilaga | Kab. Puncak, Papua Tengah\nRS Umum Daerah Kabupaten Intan Jaya | Kab. Intan Jaya, Papua Tengah\nRS Umum Daerah Kabupaten Mimika | Kab. Mimika, Papua Tengah\nRS Umum Daerah Mulia | Kab. Puncak Jaya, Papua Tengah\nRS Umum Daerah Paniai | Kab. Paniai, Papua Tengah\nRS Umum Daerah Pratama Dogiyai | Kab. Dogiyai, Papua Tengah\nRS Umum Daerah Pratama Waghete | Kab. Deiyai, Papua Tengah\nRS Umum Nabire | Kab. Nabire, Papua Tengah\nRS Waa Banti | Kab. Mimika, Papua Tengah\n# Arti kategori\n- Cashless, tanpa persetujuan akhir: rawat inap tanpa bayar di depan, dan pulang tanpa menunggu persetujuan akhir klaim dari Prudential.\n- Cashless, dengan persetujuan akhir: tetap cashless, tapi RS menunggu persetujuan akhir klaim sebelum pasien pulang, jadi proses pulang bisa lebih lama.\n- Reimbursement: bayar dulu, lalu ajukan penggantian biaya.\n# Sebelum berobat\n- Daftar ini adalah PRUPriority Hospitals per 16 November 2026 (diambil 19 November 2026). Daftar bisa berubah sewaktu-waktu, cek ulang di situs PRUMedical Network sebelum rawat inap.\n- RS di luar daftar tetap bisa dipakai lewat reimbursement sesuai ketentuan polis.\n- PRUWell: berobat di PRUPriority Hospitals (cashless maupun reimbursement) membuat Multiplier tetap 1, jadi premi tidak dinaikkan karena klaim.\n- Cashless tetap mengikuti persetujuan penjaminan. Biaya di luar manfaat polis tetap dibayar sendiri.",
+  "attachment": null,
+  "sources": [
+   {
+    "name": "PRUMedical Network: Daftar PRUPriority Hospitals Dalam Negeri",
+    "url": "https://pmn-beta.koidigi.com/layanan"
+   },
+   {
+    "name": "PRUMedical Network (situs Prudential)",
+    "url": "https://www.prudential.co.id/id/claims-and-services/pru-medical-network/layanan/"
+   }
+  ],
+  "updated": "2026-11-19",
+  "origin": "new",
+  "word": "Papua"
+ },
+ {
+  "id": "rs-semarang",
+  "title": "RS rekanan Semarang (kota & kabupaten)",
+  "category": "Rumah Sakit",
+  "tags": [
+   "rumah sakit",
+   "PRUPriority",
+   "cashless",
+   "Semarang"
+  ],
+  "summary": "24 RS PRUPriority di Kota dan Kabupaten Semarang per 16 Nov 2026: 15 cashless (11 tanpa persetujuan akhir, 4 dengan persetujuan akhir), 9 reimbursement.",
+  "content": "# Cashless, tanpa persetujuan akhir (11)\nRumah sakit | Lokasi\nRSIA Anugerah Semarang | Kota Semarang\nKlinik Rawat Inap Esensia | Kota Semarang\nRS Hermina Banyumanik | Kota Semarang\nRS Hermina Pandanaran Semarang | Kota Semarang\nRS Keluarga Sehat III Semarang | Kota Semarang\nRS Khusus Bedah Columbia Asia Semarang | Kota Semarang\nRS Panti Wilasa Dr Cipto | Kota Semarang\nRS Primaya Hospital Semarang | Kota Semarang\nRS Samsoe Hidajat | Kota Semarang\nRS Telogorejo | Kota Semarang\nRS Ken Saras | Kab. Semarang\n# Cashless, dengan persetujuan akhir (4)\nRumah sakit | Lokasi\nRSUP Dr. Kariadi | Kota Semarang\nRS Siloam Hospitals Semarang Srondol | Kota Semarang\nRS St Elisabeth Semarang | Kota Semarang\nRSUD K.R.M.T. Wongsonegoro Semarang | Kab. Semarang\n# Reimbursement (9)\nRumah sakit | Lokasi\nJEC Candi Semarang | Kota Semarang\nRS Umum Bhayangkara Akpol Semarang | Kota Semarang\nRS Umum Bhayangkara Semarang | Kota Semarang\nRS Umum Daerah dr. Adhyatma, MPH | Kota Semarang\nRS Umum Daerah Mijen | Kota Semarang\nRS Umum Nasional Diponegoro | Kota Semarang\nRS Umum Tk.III Bhakti Wira Tamtama Smg | Kota Semarang\nRS Umum Daerah dr. Gondo Suwarno | Kab. Semarang\nRS Umum Daerah dr. Gunawan Mangunkusumo | Kab. Semarang\n# Arti kategori\n- Cashless, tanpa persetujuan akhir: rawat inap tanpa bayar di depan, dan pulang tanpa menunggu persetujuan akhir klaim dari Prudential.\n- Cashless, dengan persetujuan akhir: tetap cashless, tapi RS menunggu persetujuan akhir klaim sebelum pasien pulang, jadi proses pulang bisa lebih lama.\n- Reimbursement: bayar dulu, lalu ajukan penggantian biaya.\n# Sebelum berobat\n- Daftar ini adalah PRUPriority Hospitals per 16 November 2026 (diambil 19 November 2026). Daftar bisa berubah sewaktu-waktu, cek ulang di situs PRUMedical Network sebelum rawat inap.\n- RS di luar daftar tetap bisa dipakai lewat reimbursement sesuai ketentuan polis.\n- PRUWell: berobat di PRUPriority Hospitals (cashless maupun reimbursement) membuat Multiplier tetap 1, jadi premi tidak dinaikkan karena klaim.\n- Cashless tetap mengikuti persetujuan penjaminan. Biaya di luar manfaat polis tetap dibayar sendiri.",
+  "attachment": null,
+  "sources": [
+   {
+    "name": "PRUMedical Network: Daftar PRUPriority Hospitals Dalam Negeri",
+    "url": "https://pmn-beta.koidigi.com/layanan"
+   },
+   {
+    "name": "PRUMedical Network (situs Prudential)",
+    "url": "https://www.prudential.co.id/id/claims-and-services/pru-medical-network/layanan/"
+   }
+  ],
+  "updated": "2026-11-19",
+  "origin": "new",
+  "word": "Semarang"
+ },
+ {
+  "id": "rs-solo",
+  "title": "RS rekanan Solo Raya",
+  "category": "Rumah Sakit",
+  "tags": [
+   "rumah sakit",
+   "PRUPriority",
+   "cashless",
+   "Solo"
+  ],
+  "summary": "26 RS PRUPriority di Kota Surakarta (Solo), Sukoharjo (Solo Baru), dan Karanganyar per 16 Nov 2026: 10 cashless (8 tanpa persetujuan akhir, 2 dengan persetujuan akhir), 16 reimbursement.",
+  "content": "# Cashless, tanpa persetujuan akhir (8)\nRumah sakit | Lokasi\nRS Dr Oen Kandang Sapi Solo (D/H Dr Oen Surakarta) | Kota Surakarta\nRS Hermina Solo | Kota Surakarta\nRS JIH Solo | Kota Surakarta\nRS Kasih Ibu Surakarta | Kota Surakarta\nRS Onkologi Solo | Kota Surakarta\nRS Triharsi | Kota Surakarta\nRS Dr Oen Solo Baru | Kab. Sukoharjo\nRS Indriati Solo Baru | Kab. Sukoharjo\n# Cashless, dengan persetujuan akhir (2)\nRumah sakit | Lokasi\nRSUP Surakarta (Solo) | Kota Surakarta\nRS Ortopedi Prof. Dr. R. Soeharso | Kab. Sukoharjo\n# Reimbursement (16)\nRumah sakit | Lokasi\nRS AR Fachruddin UMS | Kota Surakarta\nRS Bhayangkara Surakarta | Kota Surakarta\nRS Brayat Minulya | Kota Surakarta\nRS Jiwa Daerah Dr. Arif Zainudin Provinsi Jawa Tengah | Kota Surakarta\nRS Panti Waluyo | Kota Surakarta\nRS PKU Muhammadiyah Surakarta | Kota Surakarta\nRS Umum Daerah Bung Karno Kota Surakarta | Kota Surakarta\nRS Umum Daerah Dr. Moewardi Surakarta | Kota Surakarta\nRS Umum Daerah Ibu Fatmawati Soekarno | Kota Surakarta\nRS Umum Tk III Slamet Riyadi Surakarta | Kota Surakarta\nRS Nirmala Suri | Kab. Sukoharjo\nRS Umum Daerah Ir. Soekarno Kabupaten Sukoharjo | Kab. Sukoharjo\nRS UNS (Rumah Sakit Universitas Sebelas Maret) | Kab. Sukoharjo\nRSAU dr. Siswanto Lanud Adi Soemarmo | Kab. Karanganyar\nRS PKU Muhammadiyah Karanganyar | Kab. Karanganyar\nRS Umum Daerah Kartini Karanganyar | Kab. Karanganyar\n# Arti kategori\n- Cashless, tanpa persetujuan akhir: rawat inap tanpa bayar di depan, dan pulang tanpa menunggu persetujuan akhir klaim dari Prudential.\n- Cashless, dengan persetujuan akhir: tetap cashless, tapi RS menunggu persetujuan akhir klaim sebelum pasien pulang, jadi proses pulang bisa lebih lama.\n- Reimbursement: bayar dulu, lalu ajukan penggantian biaya.\n# Sebelum berobat\n- Daftar ini adalah PRUPriority Hospitals per 16 November 2026 (diambil 19 November 2026). Daftar bisa berubah sewaktu-waktu, cek ulang di situs PRUMedical Network sebelum rawat inap.\n- RS di luar daftar tetap bisa dipakai lewat reimbursement sesuai ketentuan polis.\n- PRUWell: berobat di PRUPriority Hospitals (cashless maupun reimbursement) membuat Multiplier tetap 1, jadi premi tidak dinaikkan karena klaim.\n- Cashless tetap mengikuti persetujuan penjaminan. Biaya di luar manfaat polis tetap dibayar sendiri.",
+  "attachment": null,
+  "sources": [
+   {
+    "name": "PRUMedical Network: Daftar PRUPriority Hospitals Dalam Negeri",
+    "url": "https://pmn-beta.koidigi.com/layanan"
+   },
+   {
+    "name": "PRUMedical Network (situs Prudential)",
+    "url": "https://www.prudential.co.id/id/claims-and-services/pru-medical-network/layanan/"
+   }
+  ],
+  "updated": "2026-11-19",
+  "origin": "new",
+  "word": "Solo"
+ },
+ {
+  "id": "rs-yogyakarta",
+  "title": "RS rekanan Yogyakarta (seluruh DIY)",
+  "category": "Rumah Sakit",
+  "tags": [
+   "rumah sakit",
+   "PRUPriority",
+   "cashless",
+   "Jogja"
+  ],
+  "summary": "20 RS PRUPriority di DI Yogyakarta (Kota Yogyakarta, Sleman, Bantul, Kulon Progo, Gunung Kidul) per 16 Nov 2026: 6 cashless (3 tanpa persetujuan akhir, 3 dengan persetujuan akhir), 14 reimbursement.",
+  "content": "# Cashless, tanpa persetujuan akhir (3)\nRumah sakit | Lokasi\nRS Bethesda Yogyakarta | Kota Yogyakarta\nRS Hermina Yogyakarta | Kab. Sleman\nRS JIH Yogyakarta | Kab. Sleman\n# Cashless, dengan persetujuan akhir (3)\nRumah sakit | Lokasi\nRSUP Dr. Sardjito | Kab. Sleman\nRS Panti Rapih | Kota Yogyakarta\nRS Siloam Hospitals Yogyakarta | Kota Yogyakarta\n# Reimbursement (14)\nRumah sakit | Lokasi\nRSPAU Dr. Suhardi Harjolukito | Kab. Bantul\nRS Griya Mahardhika Yogyakarta | Kab. Bantul\nRS Panti Nugroho | Kab. Sleman\nRS Paru Respira | Kab. Bantul\nRS Queen Latifa Kulon Progo | Kab. Kulon Progo\nRS Umum Daerah Nyi Ageng Serang | Kab. Kulon Progo\nRS Umum Daerah Panembahan Senopati | Kab. Bantul\nRS Umum Daerah Prambanan | Kab. Sleman\nRS Umum Daerah Saptosari | Kab. Gunung Kidul\nRS Umum Daerah Saras Adyatma | Kab. Bantul\nRS Umum Daerah Sleman | Kab. Sleman\nRS Umum Daerah Wates | Kab. Kulon Progo\nRS Umum Daerah Wonosari | Kab. Gunung Kidul\nRS Universitas Islam Indonesia | Kab. Bantul\n# Arti kategori\n- Cashless, tanpa persetujuan akhir: rawat inap tanpa bayar di depan, dan pulang tanpa menunggu persetujuan akhir klaim dari Prudential.\n- Cashless, dengan persetujuan akhir: tetap cashless, tapi RS menunggu persetujuan akhir klaim sebelum pasien pulang, jadi proses pulang bisa lebih lama.\n- Reimbursement: bayar dulu, lalu ajukan penggantian biaya.\n# Sebelum berobat\n- Daftar ini adalah PRUPriority Hospitals per 16 November 2026 (diambil 19 November 2026). Daftar bisa berubah sewaktu-waktu, cek ulang di situs PRUMedical Network sebelum rawat inap.\n- RS di luar daftar tetap bisa dipakai lewat reimbursement sesuai ketentuan polis.\n- PRUWell: berobat di PRUPriority Hospitals (cashless maupun reimbursement) membuat Multiplier tetap 1, jadi premi tidak dinaikkan karena klaim.\n- Cashless tetap mengikuti persetujuan penjaminan. Biaya di luar manfaat polis tetap dibayar sendiri.",
+  "attachment": null,
+  "sources": [
+   {
+    "name": "PRUMedical Network: Daftar PRUPriority Hospitals Dalam Negeri",
+    "url": "https://pmn-beta.koidigi.com/layanan"
+   },
+   {
+    "name": "PRUMedical Network (situs Prudential)",
+    "url": "https://www.prudential.co.id/id/claims-and-services/pru-medical-network/layanan/"
+   }
+  ],
+  "updated": "2026-11-19",
+  "origin": "new",
+  "word": "Jogja"
+ },
+ {
+  "id": "ln-alur",
+  "title": "Berobat ke luar negeri: alur & cek awal",
+  "category": "Luar Negeri",
+  "tags": [
+   "luar negeri",
+   "Malaysia",
+   "cashless",
+   "reimbursement",
+   "wilayah"
+  ],
+  "summary": "Peta lengkap: cek wilayah polis dulu, pilih jalur (cashless GEI, cashless PMN, atau reimbursement), lalu ikuti tenggat waktunya.",
+  "content": "# Langkah 0: cek apakah polis berlaku di negara tujuan\nProduk / plan | Wilayah | Di luar negeri bisa pakai\nPRUWell Bronze A / B | Indonesia | Tidak ditanggung\nPRUWell Silver A / B | Asia kecuali Singapura, Jepang, Hong Kong | Cashless di RS PRUPriority, atau reimbursement\nPRUWell Gold | Asia | Cashless di RS PRUPriority, atau reimbursement\nPRUWell Platinum | Seluruh dunia kecuali Amerika Serikat | Cashless di RS PRUPriority, atau reimbursement\nPRUWell Diamond | Seluruh dunia | Cashless di RS PRUPriority, atau reimbursement\nPRUSehat A / B | Asia kecuali Singapura, Jepang, Hong Kong | Reimbursement saja (cashless PRUSehat hanya di Indonesia)\n# Langkah 1: pilih jalur\nJalur | Kapan dipakai | Lihat topik\nCashless lewat GEI | RS PRUPriority luar negeri kategori \"melalui TPA\" (mis. Gleneagles, Pantai, Beacon di Malaysia) | Cashless luar negeri jalur GEI\nCashless lewat PMN | RS PRUPriority luar negeri kategori \"melalui PMN\" (mis. Sunway, Subang Jaya Medical Centre, Island Hospital) | Cashless luar negeri jalur PMN\nReimbursement | RS di luar daftar, PRUSehat, atau kalau cashless tidak sempat diurus | Reimbursement luar negeri\n# Langkah 2: urutan waktu (rawat inap terencana)\n- Konsultasi dulu di RS tujuan. Biaya konsultasi dibayar sendiri.\n- Jalur GEI: kirim formulir PAF paling lambat 7 hari kerja sebelum rencana perawatan, dan pre-admission selesai paling lambat 3 hari kerja sebelumnya.\n- Hari masuk RS: bawa paspor asli, surat jaminan (LOG) atau konfirmasi PMN, dan kartu Prudential (e-card boleh).\n- Saat pulang: bayar selisih biaya yang tidak dijamin.\n- Reimbursement: ajukan paling lambat 30 hari kalender sejak selesai rawat inap.\n# Kontak penting\nUntuk | Kontak\nGEI, cek status jaminan (24 jam) | +62 21 5096 6220\nGEI, kirim PAF & dokumen | prudential_care@globalexcel.co.id\nPrudential Customer Line / PMN | 1500085 (tekan 1, lalu 0, lalu 1)\nIsland Hospital Penang (jalur PMN) | WhatsApp +60 4-238 3333, Senin sampai Jumat 08.30 sampai 17.00, Sabtu 08.30 sampai 13.00 (waktu Penang)\n# Belum ada di dokumen resmi, tanyakan ke Prudential (1500085)\n- Kurs yang dipakai untuk klaim reimbursement dalam mata uang asing.\n- Besar tanggungan sendiri PRUSehat untuk RS luar negeri.\n- Penanganan kondisi darurat di luar negeri yang tidak sempat pre-admission.",
+  "attachment": null,
+  "sources": [
+   {
+    "name": "PRUMedical Network: Cashless (termasuk luar negeri)",
+    "url": "https://www.prudential.co.id/id/claims-support/prumedicalnetwork/cashless/"
+   },
+   {
+    "name": "Formulir & alur Pre-Admission (PAF) Perawatan Luar Negeri, GEI",
+    "url": "https://www.prudential.co.id/content/dam/prudential-aem-lbu/plai/pdf/Formulir-Pre-Admission-PAF-Perawatan-Luar-Negeri.pdf"
+   },
+   {
+    "name": "Ringkasan Produk PRUWell Medical (v3)",
+    "url": "https://www.prudential.co.id/content/dam/prudential-aem-lbu/plai/pdf/ps-pruwell-medical-v3.pdf"
+   },
+   {
+    "name": "RIPLAY PRUSehat (Agustus 2026)",
+    "url": "https://www.prudential.co.id/content/dam/prudential-aem-lbu/plai/pdf/ps-riplay-padk37-prusehat-260821.pdf"
+   },
+   {
+    "name": "PRUPriority Hospitals Luar Negeri",
+    "url": "https://pmn-beta.koidigi.com/layanan_luar"
+   }
+  ],
+  "updated": "2026-11-19",
+  "origin": "new",
+  "word": "Alur"
+ },
+ {
+  "id": "ln-cashless-gei",
+  "title": "Cashless luar negeri jalur GEI (TPA): langkah lengkap",
+  "category": "Luar Negeri",
+  "tags": [
+   "luar negeri",
+   "cashless",
+   "GEI",
+   "TPA",
+   "PAF",
+   "LOG"
+  ],
+  "summary": "Untuk RS kategori \"melalui TPA\". Dua tahap wajib: pra-otorisasi (kirim PAF, min. 7 hari kerja) dan pre-admission (min. 3 hari kerja). Tanpa keduanya, cashless tidak bisa diproses.",
+  "content": "# Apa itu GEI\nGlobal Excel Indonesia (GEI) adalah pihak ketiga (TPA) yang mengurus penjaminan cashless luar negeri untuk Prudential. RS di daftar luar negeri dengan kategori \"Cashless, dengan persetujuan akhir melalui TPA\" memakai jalur ini.\n# Tahap 1: pra-otorisasi\n- Nasabah menghubungi RS sendiri untuk jadwal konsultasi dengan dokter.\n- Siapkan: formulir PAF, kartu Prudential (e-card atau fotokopi kartu), fotokopi paspor yang masih berlaku milik Tertanggung dan Pemegang Polis, nomor HP dan email aktif, serta hasil medis atau surat rujukan dokter sebelumnya (kalau ada).\n- Datang konsultasi sesuai jadwal. Biaya konsultasi dibayar sendiri.\n- Dokter mengisi PAF bagian II sampai V. Nasabah mengisi bagian I dan VI.\n- Kirim PAF dan dokumen ke prudential_care@globalexcel.co.id, paling lambat 7 hari kerja sebelum rencana perawatan.\n- Pra-otorisasi belum menghasilkan surat jaminan (LOG).\n# Tahap 2: pre-admission\n- GEI memeriksa dokumen. Status dikirim lewat SMS ke nomor yang terdaftar di Prudential.\n- Pre-admission paling lambat 3 hari kerja sebelum rencana perawatan.\n- Surat jaminan (LOG) dikirim ke email dan nomor HP yang ditulis di PAF.\n# Hari masuk RS\n- Bawa paspor asli, softcopy LOG, dan kartu Prudential.\n- Kalau ada perubahan kondisi medis, RS yang memberi kabar ke GEI.\n# Saat pulang\n- Setelah surat jaminan akhir terbit, nasabah membayar selisih biaya yang tidak dijamin.\n- Prudential membayar sesuai batas manfaat, plan, dan ketentuan polis.\n- Biaya konsultasi awal bisa diajukan lewat reimbursement, asalkan rawat inapnya disetujui dan konsultasinya terkait rawat inap tersebut.\n# Hal penting\n- Kalau pra-otorisasi dan pre-admission tidak dilakukan, jaminan cashless tidak bisa diproses.\n- Bagian asuransi di sebagian RS luar negeri tidak buka 24 jam. Cek jam kerjanya sebelum mengurus.\n- Status jaminan bisa dicek 24 jam di GEI: +62 21 5096 6220 (biaya telepon internasional berlaku).",
+  "attachment": null,
+  "sources": [
+   {
+    "name": "Formulir & alur Pre-Admission (PAF) Perawatan Luar Negeri, GEI",
+    "url": "https://www.prudential.co.id/content/dam/prudential-aem-lbu/plai/pdf/Formulir-Pre-Admission-PAF-Perawatan-Luar-Negeri.pdf"
+   },
+   {
+    "name": "PRUMedical Network: Cashless (termasuk luar negeri)",
+    "url": "https://www.prudential.co.id/id/claims-support/prumedicalnetwork/cashless/"
+   }
+  ],
+  "updated": "2026-11-19",
+  "origin": "new",
+  "word": "GEI"
+ },
+ {
+  "id": "ln-cashless-pmn",
+  "title": "Cashless luar negeri jalur PMN (langsung Prudential)",
+  "category": "Luar Negeri",
+  "tags": [
+   "luar negeri",
+   "cashless",
+   "PMN",
+   "Sunway",
+   "Island Hospital",
+   "Malaysia"
+  ],
+  "summary": "Untuk RS kategori \"melalui PMN\", tanpa pihak ketiga. Daftar lewat RS, konfirmasi jaminan dikirim PMN lewat SMS atau WhatsApp. Di Malaysia: Sunway, Subang Jaya Medical Centre, Island Hospital, Mahkota, Penang Adventist, Regency.",
+  "content": "# Bedanya dengan jalur GEI\nDi RS jalur PMN, penjaminan diurus langsung oleh Prudential (PRUMedical Network), tanpa pihak ketiga dan tanpa reimbursement. Contohnya Sunway Medical Centre: sejak Juni 2025 penjaminannya diurus langsung oleh Prudential, setelah sebelumnya lewat pihak ketiga selama lebih dari 5 tahun.\n# Pra-pendaftaran (pre-otorisasi)\n- Hubungi RS untuk jadwal konsultasi.\n- Datang konsultasi dengan kartu Prudential (e-card atau fotokopi kartu) dan fotokopi paspor yang masih berlaku milik Tertanggung dan Pemegang Polis.\n- Kalau dokter menyarankan rawat inap, lanjut ke pre-admission.\n# Pre-admission\n- Serahkan ke RS: kartu Prudential, fotokopi paspor, rekam medis kalau sebelumnya dirawat di Indonesia, serta surat pernyataan pendaftaran rawat inap dan surat pernyataan selisih biaya (kalau ada) yang disiapkan RS untuk ditandatangani.\n- Konfirmasi jaminan cashless dikirim PMN lewat SMS atau WhatsApp ke nomor Pemegang Polis yang terdaftar.\n- Datang ke RS sesuai jadwal setelah disetujui PMN.\n# Selama dan setelah rawat inap\n- Tempati kamar sesuai plan.\n- Kalau tidak ada selisih biaya, langsung pulang. Kalau ada, bayar selisihnya di RS.\n# Kontak RS jalur PMN yang dicantumkan Prudential\nRS | Kontak\nIsland Hospital Penang | WhatsApp +60 4-238 3333 (International Service Provider), Senin sampai Jumat 08.30 sampai 17.00, Sabtu 08.30 sampai 13.00, Minggu dan libur tutup (waktu Penang)\nRaffles Hospital Singapura | WhatsApp +62 812-8400-5986, Senin sampai Jumat 09.00 sampai 18.00 WIB\n# Fasilitas di Sunway Medical Centre (menurut berita kerja sama)\n- Ketersediaan kamar dijamin.\n- Penjemputan dari bandara.\n- Layanan khusus untuk pasien dari Indonesia.\n# Catatan\n- Singapura tidak termasuk wilayah PRUSehat dan PRUWell Silver. Cek wilayah plan sebelum memakai RS Singapura.",
+  "attachment": null,
+  "sources": [
+   {
+    "name": "PRUMedical Network: Cashless (termasuk luar negeri)",
+    "url": "https://www.prudential.co.id/id/claims-support/prumedicalnetwork/cashless/"
+   },
+   {
+    "name": "Media Asuransi News: Prudential kerja sama langsung dengan Sunway Medical Centre (24 Jun 2025)",
+    "url": "https://mediaasuransinews.co.id/asuransi/prudential-indonesia-dan-prudential-syariah-jalin-kerja-sama-dengan-smc-malaysia/"
+   },
+   {
+    "name": "PRUPriority Hospitals Luar Negeri",
+    "url": "https://pmn-beta.koidigi.com/layanan_luar"
+   }
+  ],
+  "updated": "2026-11-19",
+  "origin": "new",
+  "word": "PMN"
+ },
+ {
+  "id": "ln-reimburse",
+  "title": "Reimbursement luar negeri: dokumen & batas waktu",
+  "category": "Luar Negeri",
+  "tags": [
+   "luar negeri",
+   "reimbursement",
+   "dokumen",
+   "PULSE",
+   "PRUSehat"
+  ],
+  "summary": "Bayar dulu di RS, lalu ajukan klaim paling lambat 30 hari kalender sejak selesai rawat inap. Dokumen dalam Bahasa Indonesia atau Inggris. Pembayaran maks. 30 hari sejak klaim disetujui.",
+  "content": "# Kapan dipakai\n- Semua klaim PRUSehat di luar negeri (cashless PRUSehat hanya di Indonesia).\n- RS luar negeri yang tidak ada di daftar PRUPriority Hospitals.\n- Cashless tidak sempat diurus.\n# Batas waktu\n- Ajukan paling lambat 30 hari kalender sejak Tertanggung selesai rawat inap.\n- Pembayaran paling lambat 30 hari kalender sejak klaim disetujui.\n# Dokumen\n- Formulir klaim, diisi lengkap oleh Pemegang Polis. Isi bagian \"Apakah ini klaim perawatan di luar negeri?\" dengan nama negaranya.\n- Surat keterangan dokter dan/atau resume medis, ditandatangani dokter dan dicap RS.\n- Kuitansi asli dan rincian detail kuitansi.\n- Fotokopi kuitansi yang dilegalisir.\n- Fotokopi semua hasil pemeriksaan penunjang atau laboratorium beserta interpretasinya.\n- Kuesioner 1 atau 2 sesuai diagnosis (kalau diminta).\n- Surat kuasa pemberian data medis, dengan meterai Rp10.000.\n- Kartu identitas Pemegang Polis dan Tertanggung (KTP, SIM, atau paspor).\n- Fotokopi halaman pertama buku tabungan atas nama Pemegang Polis.\n- Kecelakaan: tambah kronologi kejadian dan laporan polisi (kalau ada).\n- Perawatan di China: tambah Kuesioner Perawatan di Cina.\n# Bahasa dokumen\nDokumen harus dalam Bahasa Indonesia atau Bahasa Inggris dan terbaca jelas. RS di Malaysia umumnya mengeluarkan dokumen berbahasa Inggris.\n# Cara kirim\n- Lewat aplikasi PULSE.\n- Lewat pos ke Prudential Tower, Jl. Jend. Sudirman Kav. 79, Jakarta 12910.\n- Lewat agen (tenaga pemasar).\n# Tips untuk nasabah\n- Minta RS menyiapkan rincian tagihan per item dan resume medis sebelum pulang, karena mengurus dokumen dari Indonesia lebih sulit.\n- Simpan bukti kurs atau bukti pembayaran kartu kredit. Kurs yang dipakai Prudential belum tertulis di dokumen resmi, jadi konfirmasikan ke 1500085.\n- Rekening penerima bisa rekening luar negeri, tapi ada formulir deklarasi diri tambahan.",
+  "attachment": null,
+  "sources": [
+   {
+    "name": "Ringkasan Produk PRUWell Medical (v3)",
+    "url": "https://www.prudential.co.id/content/dam/prudential-aem-lbu/plai/pdf/ps-pruwell-medical-v3.pdf"
+   },
+   {
+    "name": "RIPLAY PRUSehat (Agustus 2026)",
+    "url": "https://www.prudential.co.id/content/dam/prudential-aem-lbu/plai/pdf/ps-riplay-padk37-prusehat-260821.pdf"
+   },
+   {
+    "name": "Checklist dokumen klaim Prudential",
+    "url": "https://www.prudential.co.id/export/sites/prudential-id/id/.galleries/pdf/misc/flyer-check-list-211101.pdf"
+   },
+   {
+    "name": "PRUMedical Network: Cashless (termasuk luar negeri)",
+    "url": "https://www.prudential.co.id/id/claims-support/prumedicalnetwork/cashless/"
+   }
+  ],
+  "updated": "2026-11-19",
+  "origin": "new",
+  "word": "Reimburse"
+ },
+ {
+  "id": "rs-malaysia",
+  "title": "RS rekanan Malaysia (luar negeri)",
+  "category": "Luar Negeri",
+  "tags": [
+   "rumah sakit",
+   "luar negeri",
+   "Malaysia",
+   "PRUPriority",
+   "cashless",
+   "Penang",
+   "Kuala Lumpur"
+  ],
+  "summary": "16 RS PRUPriority di Malaysia per 16 Nov 2026: 10 cashless lewat TPA, 6 cashless lewat PMN, belum ada yang khusus reimbursement. Cek wilayah plan dulu.",
+  "content": "# Cashless lewat TPA (10)\nRumah sakit | Kota\nBeacon Hospital | Petaling Jaya, Selangor\nGleneagles Hospital Kota Kinabalu | Kota Kinabalu, Sabah\nGleneagles Hospital Kuala Lumpur | Kuala Lumpur\nGleneagles Hospital Medini Johor | Iskandar Puteri, Johor\nGleneagles Hospital Penang | Penang\nKPJ Kuching Specialist Hospital | Kuching, Sarawak\nLoh Guan Lye Specialist Centre | Penang\nPantai Hospital Ayer Keroh | Melaka\nPantai Hospital Kuala Lumpur | Kuala Lumpur\nPantai Hospital Penang | Bayan Baru, Penang\n# Cashless lewat PMN (6)\nRumah sakit | Kota\nIsland Hospital Penang | George Town, Penang\nMahkota Specialist Hospital | Melaka\nPenang Adventist Hospital | Penang\nRegency Specialist Hospital | Johor Bahru, Johor\nSubang Jaya Medical Centre | Subang Jaya, Selangor\nSunway Medical Centre | Bandar Sunway, Selangor\n# Reimbursement\n- Tidak ada RS Malaysia di kategori \"Reimbursement (Luar Negeri)\" per 16 November 2026.\n- RS di luar daftar tetap bisa dipakai lewat reimbursement, sesuai wilayah pertanggungan polis.\n# Arti kategori\n- Kedua jalur cashless tetap \"dengan persetujuan akhir\": RS menunggu persetujuan akhir klaim sebelum pasien pulang.\n- TPA: penjaminan diurus pihak administrator (Third Party Administrator) yang bekerja sama dengan Prudential. PMN: penjaminan diurus langsung lewat PRUMedical Network.\n# Cek dulu wilayah pertanggungan\nProduk / plan | Bisa dipakai di Malaysia?\nPRUWell Bronze A / B | Tidak, wilayahnya Indonesia saja\nPRUWell Silver A / B | Ya (Asia kecuali Singapura, Jepang, Hong Kong)\nPRUWell Gold, Platinum, Diamond | Ya\nPRUSehat | Ya, tapi khusus luar negeri lewat reimbursement\n# Sebelum berangkat\n- Lakukan Pra-Pendaftaran rawat inap luar negeri dulu (diminta di situs PRUMedical Network).\n- PRUWell: berobat di PRUPriority Hospitals membuat Multiplier tetap 1.\n- Daftar per 16 November 2026 (diambil 19 November 2026). Bisa berubah, cek ulang sebelum berangkat.",
+  "attachment": null,
+  "sources": [
+   {
+    "name": "PRUMedical Network: PRUPriority Hospitals Luar Negeri",
+    "url": "https://pmn-beta.koidigi.com/layanan_luar"
+   },
+   {
+    "name": "Ringkasan Produk PRUWell Medical (wilayah per plan)",
+    "url": "https://www.prudential.co.id/content/dam/prudential-aem-lbu/plai/pdf/ps-pruwell-medical-v3.pdf"
+   }
+  ],
+  "updated": "2026-11-19",
+  "origin": "new",
+  "word": "Malaysia"
+ },
+ {
+  "id": "ln-contoh",
+  "title": "Contoh kasus: berobat ke Malaysia",
+  "category": "Luar Negeri",
+  "tags": [
+   "luar negeri",
+   "Malaysia",
+   "contoh",
+   "ilustrasi",
+   "Penang",
+   "Kuala Lumpur"
+  ],
+  "summary": "Empat ilustrasi (bukan kasus nyata): operasi terencana jalur GEI, rawat inap jalur PMN di Sunway, PRUSehat sakit saat liburan di Penang, dan PRUWell Bronze yang tidak ditanggung.",
+  "content": "# Catatan\nSemua contoh di bawah adalah ilustrasi untuk menjelaskan alur, bukan kasus nasabah nyata. Angka kurs hanya contoh.\n# Contoh 1: operasi terencana, PRUWell Silver A, Gleneagles Kuala Lumpur (jalur GEI)\n- Minggu 1: Ibu A konsultasi di Gleneagles KL dan membayar biaya konsultasinya sendiri. Dokter menyarankan operasi dan mengisi PAF.\n- Hari yang sama: Ibu A mengirim PAF, fotokopi paspor, dan e-card ke prudential_care@globalexcel.co.id. Ini lebih dari 7 hari kerja sebelum jadwal operasi.\n- Minggu 2: GEI mengirim LOG lewat email dan SMS, lebih dari 3 hari kerja sebelum operasi.\n- Hari operasi: Ibu A datang membawa paspor asli, LOG, dan e-card.\n- Hati-hati soal kamar: batas harga kamar Silver A Rp600 ribu per hari. Kalau kamar yang dipakai lebih mahal, manfaat dibayar pro rata, jadi sebagian biaya ikut menjadi tanggungan Ibu A.\n- Saat pulang: Ibu A membayar selisih yang tidak dijamin. Biaya konsultasi minggu 1 diajukan lewat reimbursement karena rawat inapnya disetujui.\n# Contoh 2: rawat inap terencana, PRUWell Gold, Sunway Medical Centre (jalur PMN)\n- Bapak B konsultasi di Sunway dengan kartu Prudential dan fotokopi paspor.\n- Untuk pre-admission, Bapak B menyerahkan rekam medis dari RS di Jakarta dan menandatangani surat pernyataan dari RS.\n- Konfirmasi jaminan masuk lewat WhatsApp ke nomor Pemegang Polis.\n- Bapak B dijemput dari bandara oleh RS. Kalau tidak ada selisih biaya, ia langsung pulang tanpa bayar.\n# Contoh 3: PRUSehat Plan B, DBD saat liburan di Penang (reimbursement)\n- Ibu C dirawat 4 malam di Pantai Hospital Penang. Karena PRUSehat, ia tidak bisa cashless di luar negeri, jadi ia membayar sendiri dulu.\n- Sebelum pulang, Ibu C meminta resume medis, rincian tagihan per item, hasil lab, dan kuitansi asli.\n- Contoh hitung kamar: tarif RM450 per malam, dengan kurs contoh Rp3.500 kira-kira Rp1.575.000 per malam. Batas kamar Plan Sehat B Rp900 ribu per hari, jadi sekitar Rp675 ribu per malam tetap menjadi biaya sendiri.\n- Manfaat lain juga mengikuti batas per manfaat PRUSehat, dikurangi tanggungan sendiri (besarnya untuk RS luar negeri perlu dikonfirmasi ke Prudential).\n- Klaim diajukan lewat PULSE paling lambat 30 hari kalender setelah pulang.\n# Contoh 4: PRUWell Bronze A, sakit saat di Malaysia\n- Wilayah Bronze A hanya Indonesia, jadi perawatan di Malaysia tidak ditanggung, baik cashless maupun reimbursement.\n- Kalau nasabah sering ke Malaysia, diskusikan plan Silver ke atas. Perubahan plan mengikuti ketentuan dan seleksi risiko Prudential.",
+  "attachment": null,
+  "sources": [
+   {
+    "name": "PRUMedical Network: Cashless (termasuk luar negeri)",
+    "url": "https://www.prudential.co.id/id/claims-support/prumedicalnetwork/cashless/"
+   },
+   {
+    "name": "Formulir & alur Pre-Admission (PAF) Perawatan Luar Negeri, GEI",
+    "url": "https://www.prudential.co.id/content/dam/prudential-aem-lbu/plai/pdf/Formulir-Pre-Admission-PAF-Perawatan-Luar-Negeri.pdf"
+   },
+   {
+    "name": "Ringkasan Produk PRUWell Medical (v3)",
+    "url": "https://www.prudential.co.id/content/dam/prudential-aem-lbu/plai/pdf/ps-pruwell-medical-v3.pdf"
+   },
+   {
+    "name": "RIPLAY PRUSehat (Agustus 2026)",
+    "url": "https://www.prudential.co.id/content/dam/prudential-aem-lbu/plai/pdf/ps-riplay-padk37-prusehat-260821.pdf"
+   },
+   {
+    "name": "Media Asuransi News: Prudential kerja sama langsung dengan Sunway Medical Centre (24 Jun 2025)",
+    "url": "https://mediaasuransinews.co.id/asuransi/prudential-indonesia-dan-prudential-syariah-jalin-kerja-sama-dengan-smc-malaysia/"
+   }
+  ],
+  "updated": "2026-11-19",
+  "origin": "new",
+  "word": "Contoh"
+ }
+]
