@@ -64,6 +64,8 @@ input:focus,select:focus,textarea:focus{outline:2px solid #f3b6c0;border-color:v
 .chibi-pick .x{position:absolute;top:-7px;right:-7px;width:20px;height:20px;border-radius:50%;border:1px solid var(--line);background:#fff;font-size:11px;line-height:1;display:none;cursor:pointer}
 .chibi-pick:hover .x{display:block}
 .chibi-add{display:grid;place-items:center;font-size:22px;color:var(--muted)}
+@media (hover:none){.chibi-pick .x{display:block}}
+.linkish{background:none;border:0;padding:0;color:var(--brand);font-weight:700;cursor:pointer;font-size:12px}
 .swatches{display:flex;gap:8px}
 .sw{width:34px;height:34px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 1px var(--line);cursor:pointer}
 .sw.on{box-shadow:0 0 0 2px var(--ink)}
@@ -711,7 +713,7 @@ for(const k in ICON_SVG){ ICON[k]='data:image/svg+xml;charset=utf-8,'+encodeURIC
 
 /* ---------------- STATE ---------------- */
 const uid = () => Math.random().toString(36).slice(2,9);
-function defaultState(){
+var defaultState=function(){
   return {
     category:'kesehatan', byCat:{}, customColors:{main:'#0f4c5c',accent:'#e4572e'},
     layout:'tabel', theme:'klasik', chibi:'hai', chibiSide:'left',
@@ -731,6 +733,18 @@ function defaultState(){
     rateLabel:'', agent:''
   };
 }
+/* ---------------- THIS DEVICE ONLY (never synced) ---------------- */
+const DEV_KEY='studio-premi-device-v1';
+const LOOK_KEYS=['layout','theme','customColors','chibi','chibiSide','title'];
+function devGet(){ try{return JSON.parse(localStorage.getItem(DEV_KEY)||'{}');}catch(e){return {};} }
+function devSet(o){ try{localStorage.setItem(DEV_KEY,JSON.stringify(o));return true;}catch(e){return false;} }
+function hiddenChibis(){ return devGet().hiddenChibis||[]; }
+function visibleBuiltins(){ const hid=hiddenChibis(); return Object.entries(BUILTIN_CHIBI).filter(([id])=>!hid.includes(id)); }
+function allChibiIds(){ return [...visibleBuiltins().map(([id])=>id), ...customChibis.map(c=>c.id)]; }
+function firstChibi(except){ return allChibiIds().find(id=>id!==except) || ''; }
+function applyDeviceLook(st){ const d=devGet().look; if(d) Object.assign(st, JSON.parse(JSON.stringify(d))); return st; }
+const _baseDefaultState=defaultState;
+defaultState=function(){ return applyDeviceLook(_baseDefaultState()); };
 let S = defaultState();
 let customChibis = []; // {id, name, src, assetId?}
 
@@ -771,7 +785,7 @@ function price(o,p){
   const annual=row[idx];
   return {annual, monthly:Math.round(annual/11), tAge:ta, flags};
 }
-function chibiSrc(id){ return BUILTIN_CHIBI[id]?.src || customChibis.find(c=>c.id===id)?.src || BUILTIN_CHIBI.hai.src; }
+function chibiSrc(id){ return BUILTIN_CHIBI[id]?.src || customChibis.find(c=>c.id===id)?.src || (firstChibi()?chibiSrc(firstChibi()):''); }
 function recOpt(){ return S.options.find(o=>o.id===S.rec.optionId)||null; }
 function activeRows(){ return rowsDef().filter(r=>S.rows[r.id]); }
 function cls(o){ if(JK[o.product]) return JK[o.product].manual?'manual':(JK[o.product].syariah?'well':''); return o.product==='sehat'?'':(o.product==='manual'?'manual':'well'); }
@@ -814,7 +828,7 @@ function headerTabel(){
   const pillCls = len>26?'xs':(len>18?'sm':'');
   const tl=S.title.length>20?'sm':'';
   return `<div class="p-hdr ${S.chibiSide==='right'?'right':''}">
-    <img class="p-chibi" src="${chibiSrc(S.chibi)}" alt="">
+    ${chibiSrc(S.chibi)?`<img class="p-chibi" src="${chibiSrc(S.chibi)}" alt="">`:''}
     <div class="p-hdr-text">
       <div class="p-kicker">${esc(CATS[S.category].kicker)}</div>
       <div class="p-title ${tl}">${esc(S.title)}</div>${swoosh()}
@@ -918,7 +932,7 @@ function layoutKartu(){
   const n=headline();
   let h=`<div class="p-hdr2 ${S.chibiSide==='left'?'left':''}">
     <div class="h2-text"><div class="p-kicker" style="margin-bottom:-6px">${esc(CATS[S.category].kicker)}</div><div class="p-pill-navy" style="font-size:${S.title.length>24?42:50}px">${esc(S.title)}</div><div class="p-pill-soft">${esc(n)}</div>${autoSub()?`<div class="p-subpill">${esc(autoSub())}</div>`:''}</div>
-    <img class="p-chibi" src="${chibiSrc(S.chibi)}" alt=""></div>`;
+    ${chibiSrc(S.chibi)?`<img class="p-chibi" src="${chibiSrc(S.chibi)}" alt="">`:''}</div>`;
   const nOpt=S.options.length; const hf={1:46,2:42,3:38,4:30}[nOpt]||30;
   h+=`<div class="p-cards">${S.options.map(o=>`<div class="p-card ${o.id===S.rec.optionId?'rec':''}">
      <div class="p-card-h" style="font-size:${hf}px">${esc(optLabel(o))}${o.id===S.rec.optionId?'<span class="recbadge">★ Rekomendasi</span>':''}</div>
@@ -926,8 +940,8 @@ function layoutKartu(){
      ${activeRows().map(r=>`<div class="p-tile"><img src="${ICON[r.icon]}" alt=""><div><div class="tl">${esc(r.label)}</div><div class="tv" style="font-size:${nOpt>=4?21:(nOpt===3?24:27)}px">${esc(benefitShort(o,r.id))}</div></div></div>`).join('')}
   </div>`).join('')}</div>`;
   const rb=recBox(); const nb=notesBox(true);
-  const alt = S.chibi==='love'?'ketawa':'love';
-  if(rb&&nb) h+=`<div class="p-two"><div style="position:relative">${rb.replace('p-box p-rec','p-box p-rec" style="margin-top:0;height:100%;padding-bottom:230px')}<img src="${chibiSrc(alt)}" alt="" style="position:absolute;right:18px;bottom:6px;height:230px;width:auto"></div><div>${nb}</div></div>`;
+  const altId = ['love','ketawa'].filter(id=>allChibiIds().includes(id)&&id!==S.chibi)[0] || firstChibi(S.chibi); const alt = altId;
+  if(rb&&nb) h+=`<div class="p-two"><div style="position:relative">${rb.replace('p-box p-rec','p-box p-rec" style="margin-top:0;height:100%;padding-bottom:230px')}${alt?`<img src="${chibiSrc(alt)}" alt="" style="position:absolute;right:18px;bottom:6px;height:230px;width:auto">`:''}</div><div>${nb}</div></div>`;
   else h+=(rb||'')+(nb?`<div style="margin-top:24px">${nb}</div>`:'');
   h+=projection()+footer();
   return h;
@@ -1023,7 +1037,7 @@ function renderEditor(){
   // 1. Template
   const lays=h('div',{class:'layouts'},['tabel','kartu','sorotan'].map(k=>h('div',{class:'lay'+(S.layout===k?' on':''),onclick:()=>{S.layout=k;renderEditor();renderPoster();},html:LAYOUT_ICONS[k]+({tabel:'Tabel',kartu:'Kartu',sorotan:'Sorotan'}[k])})));
   const chibis=h('div',{class:'chibis'},
-    Object.entries(BUILTIN_CHIBI).map(([id,c])=>h('div',{class:'chibi-pick'+(S.chibi===id?' on':''),title:c.name,onclick:()=>{S.chibi=id;renderEditor();renderPoster();}},h('img',{src:c.src,alt:c.name}))),
+    visibleBuiltins().map(([id,c])=>h('div',{class:'chibi-pick'+(S.chibi===id?' on':''),title:c.name,onclick:()=>{S.chibi=id;renderEditor();renderPoster();}},h('img',{src:c.src,alt:c.name}),h('button',{class:'x',title:'Sembunyikan di perangkat ini',onclick:e=>{e.stopPropagation();hideBuiltinChibi(id);}},'✕'))),
     customChibis.map(c=>h('div',{class:'chibi-pick'+(S.chibi===c.id?' on':''),title:c.name,onclick:()=>{S.chibi=c.id;renderEditor();renderPoster();}},h('img',{src:c.src,alt:c.name}),h('button',{class:'x',title:'Hapus',onclick:e=>{e.stopPropagation();removeChibi(c);}},'✕'))),
     h('div',{class:'chibi-pick chibi-add',title:'Upload chibi baru',onclick:()=>$('#chibi-file').click()},'+'));
   const sw=h('div',{class:'swatches',style:'flex-wrap:wrap'},
@@ -1040,10 +1054,15 @@ function renderEditor(){
     h('div',{class:'row',style:'margin-top:12px'},h('label',{},'Chibi'),h('div',{class:'seg',style:'margin-left:auto'},['left','right'].map(s=>h('button',{class:S.chibiSide===s?'on':'',onclick:()=>{S.chibiSide=s;renderEditor();renderPoster();}},s==='left'?'Kiri':'Kanan')))),
     chibis,
     h('div',{class:'hint'},'Upload PNG tanpa latar (atau JPG berlatar putih, latarnya dihapus otomatis).'),
+    hiddenChibis().length ? h('div',{class:'hint'},h('button',{class:'linkish',onclick:restoreBuiltinChibis},`Tampilkan lagi chibi bawaan (${hiddenChibis().length})`)) : null,
     h('div',{class:'row',style:'margin-top:12px'},h('label',{},'Warna'),sw),
     themeName, colorRow,
     h('div',{class:'row',style:'margin-top:6px'},h('label',{},'Template tersimpan'),h('button',{class:'btn small',style:'margin-left:auto',onclick:()=>askName('Simpan sebagai template','Nama template, mis. Tabel keluarga',saveTemplate)},'+ Simpan tampilan ini')),
-    presetBox
+    presetBox,
+    h('div',{class:'row',style:'margin-top:14px'},h('label',{},'Default perangkat ini'),
+      h('button',{class:'btn small',style:'margin-left:auto',onclick:setDeviceDefault},'★ Jadikan default'),
+      devGet().look ? h('button',{class:'btn small ghost danger',onclick:clearDeviceDefault},'Reset') : null),
+    h('div',{class:'hint'}, devGet().look ? 'Perbandingan baru di browser ini mulai dengan tampilan default kamu. Tidak mengubah perangkat orang lain.' : 'Simpan tampilan sekarang sebagai awal untuk perbandingan baru, hanya di browser ini.')
   ));
   renderPresetList();
   // 2. Nasabah
@@ -1311,9 +1330,23 @@ $('#chibi-file').addEventListener('change',async e=>{
     toast('Chibi ditambahkan'); S.chibi=id; await loadChibis();
   }catch(err){ customChibis.push({id,name,src:dataUrl}); S.chibi=id; renderEditor(); renderPoster(); toast('Chibi dipakai sementara (belum tersimpan).'); }
 });
+function hideBuiltinChibi(id){
+  const d=devGet(); d.hiddenChibis=[...new Set([...(d.hiddenChibis||[]),id])];
+  if(d.look&&d.look.chibi===id) d.look.chibi=firstChibi(id);
+  devSet(d);
+  if(S.chibi===id) S.chibi=firstChibi(id);
+  renderEditor(); renderPoster(); toast('Chibi disembunyikan di perangkat ini');
+}
+function restoreBuiltinChibis(){ const d=devGet(); delete d.hiddenChibis; devSet(d); renderEditor(); renderPoster(); toast('Chibi bawaan ditampilkan lagi'); }
+function setDeviceDefault(){
+  const d=devGet(); d.look=JSON.parse(JSON.stringify(Object.fromEntries(LOOK_KEYS.map(k=>[k,S[k]]))));
+  if(!devSet(d)){ toast('Gagal menyimpan di browser ini (penyimpanan penuh atau diblokir)'); return; }
+  renderEditor(); toast('Tampilan ini jadi default di perangkat ini');
+}
+function clearDeviceDefault(){ const d=devGet(); delete d.look; devSet(d); renderEditor(); toast('Default dikembalikan ke tampilan awal'); }
 async function removeChibi(c){
   try{ await store.del('chibis',c.id); if(c.assetId&&ASSETS){ try{await ASSETS.delete(c.assetId);}catch(e){} } }catch(e){}
-  if(S.chibi===c.id) S.chibi='hai'; await loadChibis();
+  await loadChibis(); if(S.chibi===c.id){ S.chibi=firstChibi(c.id); renderEditor(); renderPoster(); }
 }
 
 /* ---------------- EXPORT ---------------- */
